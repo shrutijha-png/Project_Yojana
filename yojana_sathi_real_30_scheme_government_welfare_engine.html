@@ -1,0 +1,1698 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yojana Sathi | Verified 30-Scheme Citizen Welfare Discovery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            civic: {
+              navy: '#0F1E3D',
+              indigo: '#1A3263',
+              saffron: '#F97316',
+              emerald: '#0D9488',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    .view-section {
+      animation: fadeSlideIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .tricolor-bar {
+      background: linear-gradient(90deg, #FF9933 0%, #FF9933 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #138808 66.66%, #138808 100%);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+  <!-- Top Civic Tricolor Accent Strip -->
+  <div class="h-1.5 w-full tricolor-bar"></div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-civic-navy/95 backdrop-blur-md text-white shadow-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand Logo -->
+        <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none">
+          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <svg class="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z" />
+            </svg>
+          </div>
+          <div>
+            <span class="font-display font-extrabold text-xl tracking-tight text-white block leading-none">Yojana <span class="text-amber-400">Sathi</span></span>
+            <span class="text-[11px] text-slate-300 tracking-wider uppercase font-medium">30-Scheme Verified Engine</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center space-x-1 lg:space-x-2" aria-label="Primary Navigation">
+          <button data-nav="home" onclick="navigateTo('home')" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">Home</button>
+          <button data-nav="find" onclick="navigateTo('find')" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">Find Schemes</button>
+          <button data-nav="results" onclick="navigateTo('results')" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">
+            Results <span id="nav-results-badge" class="hidden ml-1 px-1.5 py-0.5 text-[10px] rounded-full bg-emerald-500 text-white font-bold">30</span>
+          </button>
+          <button data-nav="explore" onclick="navigateTo('explore')" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">Explore All 30</button>
+          <button data-nav="about" onclick="navigateTo('about')" class="nav-link px-3.5 py-2 rounded-lg text-sm font-medium transition-colors">About &amp; Logic</button>
+        </nav>
+
+        <!-- Desktop Actions -->
+        <div class="hidden md:flex items-center gap-2.5">
+          <button onclick="openFlaskCodeModal()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/15 text-slate-200 text-xs font-semibold transition-colors flex items-center gap-1.5" title="Get updated app.py for local Flask deployment">
+            <svg class="w-4 h-4 text-amber-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+            </svg>
+            <span>Flask `app.py`</span>
+          </button>
+          <button onclick="navigateTo('find')" class="bg-orange-500 hover:bg-orange-600 text-white text-sm font-semibold px-4 py-2 rounded-xl shadow-sm transition-all flex items-center gap-1.5">
+            <span>Check Eligibility</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-lg text-slate-200 hover:bg-white/10 focus:outline-none" aria-label="Toggle Menu">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-civic-indigo border-t border-white/10 px-4 pt-2 pb-4 space-y-1">
+      <button data-nav="home" onclick="navigateTo('home'); toggleMobileMenu()" class="nav-link-mobile block w-full text-left px-4 py-3 rounded-xl text-base font-medium">Home</button>
+      <button data-nav="find" onclick="navigateTo('find'); toggleMobileMenu()" class="nav-link-mobile block w-full text-left px-4 py-3 rounded-xl text-base font-medium">Find Schemes</button>
+      <button data-nav="results" onclick="navigateTo('results'); toggleMobileMenu()" class="nav-link-mobile block w-full text-left px-4 py-3 rounded-xl text-base font-medium">Results</button>
+      <button data-nav="explore" onclick="navigateTo('explore'); toggleMobileMenu()" class="nav-link-mobile block w-full text-left px-4 py-3 rounded-xl text-base font-medium">Explore All 30 Schemes</button>
+      <button data-nav="about" onclick="navigateTo('about'); toggleMobileMenu()" class="nav-link-mobile block w-full text-left px-4 py-3 rounded-xl text-base font-medium">About &amp; Logic</button>
+      <button onclick="openFlaskCodeModal(); toggleMobileMenu()" class="block w-full text-left px-4 py-3 rounded-xl text-sm font-semibold text-amber-300 bg-white/5 mt-2">
+        ⚡ Get Updated Flask `app.py` Code
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-grow">
+
+    <!-- =================================================================== -->
+    <!-- VIEW 1: HOME                                                        -->
+    <!-- =================================================================== -->
+    <section id="view-home" class="view-section">
+      <!-- Hero Banner -->
+      <div class="relative overflow-hidden bg-gradient-to-br from-civic-navy via-civic-indigo to-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs sm:text-sm font-medium">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Powered by Real Dataset (`YS001` – `YS030`) &amp; Rule Engine</span>
+              </div>
+
+              <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15]">
+                Transparent Welfare Discovery for <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-orange-400 to-amber-200">Every Indian Citizen</span>
+              </h1>
+
+              <p class="text-slate-200 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Evaluates your demographic profile against <strong>30 verified Central Government schemes</strong> without false assumptions—explicitly separating criteria that <em>Matched</em>, conditions that <em>Need Verification</em>, and rules that <em>Do Not Match</em>.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+                <button onclick="navigateTo('find')" class="px-7 py-4 rounded-2xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-base shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center gap-2">
+                  <span>Start Eligibility Check</span>
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                  </svg>
+                </button>
+                <button onclick="navigateTo('explore')" class="px-7 py-4 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                  <span>Explore All 30 Schemes</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Quick-Start Test Personas Card -->
+            <div class="lg:col-span-5">
+              <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 sm:p-7 shadow-2xl space-y-4">
+                <div class="flex items-center justify-between border-b border-white/15 pb-3.5">
+                  <div>
+                    <p class="text-xs uppercase tracking-wider text-amber-300 font-semibold">1-Click Live Simulation</p>
+                    <h2 class="text-lg font-bold text-white">Test Real Citizen Personas</h2>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-lg bg-emerald-500/20 text-emerald-300 text-xs font-mono font-semibold">recommender.py</span>
+                </div>
+
+                <div class="space-y-2.5">
+                  <button onclick="runPresetPersona('hp_student')" class="w-full p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition-all border border-white/10 flex items-center justify-between group">
+                    <div>
+                      <span class="font-bold text-sm text-white block group-hover:text-amber-300">🎓 18yo Female Student in Himachal Pradesh</span>
+                      <span class="text-xs text-slate-300">General • Class 11th • Income ₹2,00,000 (Default `recommender.py` test)</span>
+                    </div>
+                    <span class="text-amber-300 font-bold text-sm">Run →</span>
+                  </button>
+
+                  <button onclick="runPresetPersona('small_farmer')" class="w-full p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition-all border border-white/10 flex items-center justify-between group">
+                    <div>
+                      <span class="font-bold text-sm text-white block group-hover:text-amber-300">🌾 Small Landholding Farmer (Age 42)</span>
+                      <span class="text-xs text-slate-300">OBC • Farmer • Income ₹1,20,000 • Uttar Pradesh</span>
+                    </div>
+                    <span class="text-amber-300 font-bold text-sm">Run →</span>
+                  </button>
+
+                  <button onclick="runPresetPersona('woman_entrepreneur')" class="w-full p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition-all border border-white/10 flex items-center justify-between group">
+                    <div>
+                      <span class="font-bold text-sm text-white block group-hover:text-amber-300">💼 Woman Greenfield Entrepreneur (Age 32)</span>
+                      <span class="text-xs text-slate-300">Female • General • Business / Entrepreneur • Income ₹3,50,000</span>
+                    </div>
+                    <span class="text-amber-300 font-bold text-sm">Run →</span>
+                  </button>
+
+                  <button onclick="runPresetPersona('senior_citizen')" class="w-full p-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-left transition-all border border-white/10 flex items-center justify-between group">
+                    <div>
+                      <span class="font-bold text-sm text-white block group-hover:text-amber-300">👴 Senior Citizen (Age 72)</span>
+                      <span class="text-xs text-slate-300">Male • General • Income ₹1,00,000 • Ayushman Vay Vandana &amp; RVY</span>
+                    </div>
+                    <span class="text-amber-300 font-bold text-sm">Run →</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Tier Status Explanation -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-orange-600">Honest Civic-Tech Architecture</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-civic-navy mt-1.5">How Yojana Sathi Evaluates Your Eligibility</h2>
+          <p class="text-slate-600 text-sm sm:text-base mt-2">
+            Instead of falsely claiming "100% Eligible" when field documents (like land records or SECC status) must be checked by officials, every scheme is transparently classified into three outcomes:
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white rounded-3xl p-7 border border-emerald-200/80 shadow-sm">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-4">
+              ✓ All Checked Criteria Matched
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 mb-2">1. All Checked Criteria Matched</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Every configured rule for the scheme was verified against your profile with zero mismatches and zero pending manual conditions.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-7 border border-amber-200/80 shadow-sm">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-bold mb-4">
+              ⚠ Needs Verification
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 mb-2">2. Needs Verification</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              No disqualifying mismatches were found! Your checkable attributes (e.g. Age, Gender, Occupation, Income) match, while field conditions (such as land records, bank auto-debit, or board percentile) are listed for you to verify.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-7 border border-rose-200/80 shadow-sm">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-100 text-rose-800 text-xs font-bold mb-4">
+              ✕ Not a Match
+            </div>
+            <h3 class="font-display text-lg font-bold text-slate-900 mb-2">3. Not a Match</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              One or more strict eligibility rules (such as age ceiling, gender requirement, social category, or annual income cap) do not match your profile, with exact mismatch reasons shown.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 2: FIND SCHEMES FORM                                           -->
+    <!-- =================================================================== -->
+    <section id="view-find" class="view-section hidden py-10 sm:py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Citizen Profile Inputs</span>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-civic-navy mt-1">Check Eligibility Across All 30 Schemes</h1>
+            <p class="text-slate-600 text-sm mt-1">Matches all parameters supported by <code class="font-mono text-xs bg-slate-200/70 px-1.5 py-0.5 rounded">recommend_schemes()</code>.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" onclick="fillFormPreset('hp_student')" class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-indigo-50 text-indigo-700 border border-indigo-200 hover:bg-indigo-100">🎓 HP Student</button>
+            <button type="button" onclick="fillFormPreset('small_farmer')" class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 hover:bg-emerald-100">🌾 Farmer</button>
+            <button type="button" onclick="fillFormPreset('woman_entrepreneur')" class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100">💼 Entrepreneur</button>
+            <button type="button" onclick="fillFormPreset('senior_citizen')" class="px-2.5 py-1.5 text-xs font-semibold rounded-lg bg-teal-50 text-teal-700 border border-teal-200 hover:bg-teal-100">👴 Senior 72</button>
+          </div>
+        </div>
+
+        <form id="eligibility-form" onsubmit="handleFormSubmit(event)" class="bg-white rounded-3xl shadow-lg border border-slate-200/90 p-6 sm:p-10 space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <!-- Age -->
+            <div>
+              <label for="f-age" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Age (Years) <span class="text-red-500">*</span>
+              </label>
+              <input type="number" id="f-age" min="0" max="115" required value="18"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50" />
+              <p class="text-[11px] text-slate-500 mt-1">Checked for APY (18–40), SSY (0–9), Ujjwala (18+), PM-JAY Vay Vandana (70+), PMSBY (18–70), PMJJBY (18–50), RVY (60+), etc.</p>
+            </div>
+
+            <!-- State / UT -->
+            <div>
+              <label for="f-state" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                State / Union Territory <span class="text-red-500">*</span>
+              </label>
+              <select id="f-state" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50">
+                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                <option value="Assam">Assam</option>
+                <option value="Bihar">Bihar</option>
+                <option value="Chhattisgarh">Chhattisgarh</option>
+                <option value="Delhi">Delhi (NCT)</option>
+                <option value="Goa">Goa</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Haryana">Haryana</option>
+                <option value="Jammu and Kashmir">Jammu and Kashmir</option>
+                <option value="Jharkhand">Jharkhand</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Kerala">Kerala</option>
+                <option value="Ladakh">Ladakh</option>
+                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Manipur">Manipur</option>
+                <option value="Meghalaya">Meghalaya</option>
+                <option value="Mizoram">Mizoram</option>
+                <option value="Nagaland">Nagaland</option>
+                <option value="Odisha">Odisha</option>
+                <option value="Punjab">Punjab</option>
+                <option value="Rajasthan">Rajasthan</option>
+                <option value="Sikkim">Sikkim</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Tripura">Tripura</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Uttarakhand">Uttarakhand</option>
+                <option value="West Bengal">West Bengal</option>
+              </select>
+            </div>
+
+            <!-- Social Category -->
+            <div>
+              <label for="f-category" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Social Category <span class="text-red-500">*</span>
+              </label>
+              <select id="f-category" required
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50">
+                <option value="General">General</option>
+                <option value="OBC">OBC (Other Backward Class)</option>
+                <option value="EBC">EBC (Economically Backward Class)</option>
+                <option value="DNT">DNT (De-notified, Nomadic &amp; Semi-Nomadic Tribes)</option>
+                <option value="SC">SC (Scheduled Caste)</option>
+                <option value="ST">ST (Scheduled Tribe)</option>
+              </select>
+            </div>
+
+            <!-- Gender -->
+            <div>
+              <label for="f-gender" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Gender
+              </label>
+              <select id="f-gender"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50">
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Other">Other</option>
+                <option value="">Prefer not to specify (Leaves gender unverified)</option>
+              </select>
+            </div>
+
+            <!-- Annual Family Income -->
+            <div>
+              <label for="f-income" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Annual Family Income (Rs) <span class="text-xs font-normal text-slate-500">(Optional)</span>
+              </label>
+              <div class="relative">
+                <span class="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 font-semibold">₹</span>
+                <input type="number" id="f-income" min="0" step="5000" value="200000" placeholder="Leave blank if unknown"
+                  class="w-full pl-9 pr-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50" />
+              </div>
+              <div class="flex flex-wrap gap-1.5 mt-1.5">
+                <button type="button" onclick="document.getElementById('f-income').value='200000'" class="text-[11px] px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">₹2,00,000</button>
+                <button type="button" onclick="document.getElementById('f-income').value='250000'" class="text-[11px] px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">₹2,50,000</button>
+                <button type="button" onclick="document.getElementById('f-income').value='350000'" class="text-[11px] px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">₹3,50,000</button>
+                <button type="button" onclick="document.getElementById('f-income').value='450000'" class="text-[11px] px-2 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">₹4,50,000</button>
+                <button type="button" onclick="document.getElementById('f-income').value=''" class="text-[11px] px-2 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 font-medium">Leave Blank</button>
+              </div>
+            </div>
+
+            <!-- Disability Status -->
+            <div>
+              <label for="f-disability" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Person with Disability (PwD)
+              </label>
+              <select id="f-disability"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50">
+                <option value="No">No</option>
+                <option value="Yes">Yes</option>
+              </select>
+            </div>
+
+            <!-- Occupation -->
+            <div class="sm:col-span-2">
+              <label for="f-occupation" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Occupation / Livelihood Activity
+              </label>
+              <input type="text" id="f-occupation" value="Student" placeholder="e.g., Farmer, Student, Business / Entrepreneur, Artisan / Carpenter, Street Vendor, Unorganised Worker"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50" />
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" onclick="setOccupation('Student')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Student</button>
+                <button type="button" onclick="setOccupation('Farmer / Agriculture')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Farmer / Agriculture</button>
+                <button type="button" onclick="setOccupation('Unorganised Worker / Self Employed')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Unorganised Worker</button>
+                <button type="button" onclick="setOccupation('Business / Entrepreneur')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Business / Entrepreneur</button>
+                <button type="button" onclick="setOccupation('Artisan / Craftsperson (Carpenter / Tailor / Potter)')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Artisan / Craftsperson</button>
+                <button type="button" onclick="setOccupation('Street Vendor / Hawker')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Street Vendor</button>
+                <button type="button" onclick="setOccupation('Dairy / Animal Husbandry / Fisheries')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Dairy / Fisheries</button>
+              </div>
+            </div>
+
+            <!-- Education Level -->
+            <div class="sm:col-span-2">
+              <label for="f-education" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Current / Highest Education Level
+              </label>
+              <input type="text" id="f-education" value="Passed Class 10th, currently enrolled in Class 11th" placeholder="e.g., Passed Class 10th, currently enrolled in Class 11th"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50" />
+              <div class="flex flex-wrap gap-1.5 mt-2">
+                <button type="button" onclick="setEducation('Studying in Class 8')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Studying Class 8</button>
+                <button type="button" onclick="setEducation('Studying in Class 9')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Studying Class 9</button>
+                <button type="button" onclick="setEducation('Passed Class 10th, currently enrolled in Class 11th')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Enrolled in Class 11th</button>
+                <button type="button" onclick="setEducation('Passed Class XII; regular undergraduate degree course')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Passed Class XII (UG Degree)</button>
+                <button type="button" onclick="setEducation('Post-matriculation / Diploma / Graduation')" class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-medium">Post-Matric / Diploma</button>
+              </div>
+            </div>
+
+            <!-- Merit / Exam Rank -->
+            <div class="sm:col-span-2">
+              <label for="f-rank" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                Merit / Exam Rank or Percentile Note <span class="text-xs font-normal text-slate-500">(Optional)</span>
+              </label>
+              <input type="text" id="f-rank" value="1500" placeholder="e.g., 1500 or 85th percentile"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-slate-900 bg-slate-50/50" />
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-3 border-t border-slate-100">
+            <button type="reset" class="w-full sm:w-auto px-6 py-3 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-100 transition-colors">
+              Reset Defaults
+            </button>
+            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-base shadow-lg shadow-orange-500/25 transition-all flex items-center justify-center gap-2">
+              <span>Evaluate All 30 Schemes</span>
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 3: RESULTS (LIVE RECOMMENDATIONS)                              -->
+    <!-- =================================================================== -->
+    <section id="view-results" class="view-section hidden py-8 sm:py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <!-- Profile Summary Banner -->
+        <div class="bg-civic-navy text-white rounded-3xl p-6 sm:p-8 shadow-lg">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold">
+                  Sorted by `recommender.py` Priority
+                </span>
+                <span class="text-xs text-slate-300">All 30 schemes evaluated</span>
+              </div>
+              <h1 class="font-display text-2xl sm:text-3xl font-extrabold">
+                Scheme Evaluation Results
+              </h1>
+              <div id="results-profile-pills" class="flex flex-wrap gap-2 mt-4">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="flex flex-wrap gap-3 shrink-0">
+              <button onclick="navigateTo('find')" class="px-5 py-3 rounded-xl bg-white text-civic-navy hover:bg-slate-100 font-bold text-sm transition-colors">
+                ← Edit Citizen Profile
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Status Filter Tabs -->
+        <div id="results-filter-tabs" class="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Results List -->
+        <div id="results-list" class="space-y-4">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 4: EXPLORE ALL 30 SCHEMES                                      -->
+    <!-- =================================================================== -->
+    <section id="view-explore" class="view-section hidden py-10 sm:py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-orange-600">Verified Master Dataset (`yojana_sathi_final.csv`)</span>
+            <h1 class="font-display text-2xl sm:text-3xl font-extrabold text-civic-navy mt-1">Explore All 30 Government Schemes</h1>
+            <p class="text-slate-600 text-sm mt-1">Complete, unmodified records from `YS001` to `YS030` including Merit Criteria, Benefits, and Document Notes.</p>
+          </div>
+
+          <div class="w-full md:w-80 relative">
+            <input type="text" id="explore-search" oninput="renderExploreDirectory()"
+              placeholder="Search YS001, PM-KISAN, scholarship..."
+              class="w-full pl-10 pr-4 py-3 rounded-xl bg-white border border-slate-300 focus:border-civic-indigo focus:ring-2 focus:ring-civic-indigo/20 outline-none text-sm shadow-sm" />
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Sector Filter Pills -->
+        <div id="explore-sector-pills" class="flex items-center gap-2 overflow-x-auto pb-3 mb-6 no-scrollbar">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="flex items-center justify-between mb-4 text-sm text-slate-600">
+          <p>Showing <strong id="explore-count" class="text-slate-900">30</strong> of 30 schemes</p>
+          <button id="explore-reset-btn" onclick="resetExploreFilters()" class="hidden text-orange-600 font-semibold hover:underline">Reset Filters</button>
+        </div>
+
+        <!-- 30-Scheme Cards Grid -->
+        <div id="explore-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- VIEW 5: ABOUT & METHODOLOGY                                         -->
+    <!-- =================================================================== -->
+    <section id="view-about" class="view-section hidden py-10 sm:py-14">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-slate-200/90 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-civic-indigo text-xs font-bold uppercase tracking-wider">
+            Methodology &amp; Transparency
+          </div>
+          <h1 class="font-display text-3xl font-extrabold text-civic-navy">Why Yojana Sathi Uses Tri-State Verification</h1>
+          <p class="text-slate-600 text-base leading-relaxed">
+            Most scheme portals oversimplify eligibility into a binary "Yes/No", misleading citizens when real government schemes depend on physical or database checks (such as cultivable land records for <strong>YS001 PM-KISAN</strong>, SECC 2011 household lists for <strong>YS021 Ayushman Bharat PM-JAY</strong>, or Class XII board 80th percentile cutoffs for <strong>YS012 Central Sector Scholarship</strong>).
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 pt-2">
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h2 class="font-display font-bold text-base text-civic-navy mb-2">📊 Deterministic Rule Scoring</h2>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                For every scheme (<code class="font-mono text-xs">YS001</code>–<code class="font-mono text-xs">YS030</code>), the engine separates criteria into <strong>Matched</strong>, <strong>Mismatched</strong>, and <strong>Unverified (Manual)</strong>, computing both <em>Checked Criteria Match Rate</em> and <em>Verification Coverage</em>.
+              </p>
+            </div>
+            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/80">
+              <h2 class="font-display font-bold text-base text-civic-navy mb-2">🔒 Zero Sensitive PII Collection</h2>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                In alignment with the dataset's privacy guidance, Yojana Sathi never collects Aadhaar numbers, bank account numbers, or medical documents—directing users exclusively to verified <code class="font-mono text-xs">.gov.in</code> / <code class="font-mono text-xs">.nic.in</code> portals.
+              </p>
+            </div>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-amber-50 border border-amber-200 text-amber-950 space-y-2">
+            <h3 class="font-bold text-sm">Local Python/Flask Integration Ready</h3>
+            <p class="text-xs sm:text-sm text-amber-900 leading-relaxed">
+              Want to wire your local <code class="font-mono text-xs">yojana_sathi_web/app.py</code> directly to your <code class="font-mono text-xs">recommender.py</code> and <code class="font-mono text-xs">dataset/yojana_sathi_final.csv</code>? Click the button below to copy or download the complete drop-in <code class="font-mono text-xs">app.py</code>.
+            </p>
+            <button onclick="openFlaskCodeModal()" class="mt-2 px-4 py-2 rounded-xl bg-civic-navy hover:bg-civic-indigo text-white text-xs font-bold transition-colors">
+              View &amp; Download Updated `app.py`
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Scheme Full Detail Modal -->
+  <div id="scheme-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/65 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-civic-navy text-white px-6 py-5 flex items-start justify-between gap-4 z-10">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1.5">
+            <span id="m-id" class="px-2.5 py-0.5 rounded-md bg-amber-400 text-civic-navy font-mono text-xs font-extrabold">YS001</span>
+            <span id="m-state" class="px-2.5 py-0.5 rounded-full bg-white/15 text-slate-200 text-xs font-medium">All India (Central)</span>
+            <span id="m-status-badge" class="hidden px-2.5 py-0.5 rounded-full text-xs font-bold"></span>
+          </div>
+          <h2 id="m-title" class="font-display text-xl sm:text-2xl font-extrabold leading-snug">Scheme Name</h2>
+        </div>
+        <button onclick="closeModal('scheme-modal')" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors" aria-label="Close">
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-5">
+        <!-- Benefits -->
+        <div class="p-4 rounded-2xl bg-teal-50 border border-teal-200">
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-800 block mb-1">Benefits</span>
+          <p id="m-benefits" class="text-teal-950 font-semibold text-sm sm:text-base leading-relaxed"></p>
+        </div>
+
+        <!-- Quick Metadata Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-slate-500 block">Age Band</span>
+            <strong id="m-age" class="text-slate-900 font-semibold mt-0.5 block">All Ages</strong>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-slate-500 block">Income Limit</span>
+            <strong id="m-income" class="text-slate-900 font-semibold mt-0.5 block">Not Fixed</strong>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-slate-500 block">Gender</span>
+            <strong id="m-gender" class="text-slate-900 font-semibold mt-0.5 block">All</strong>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <span class="text-slate-500 block">Category</span>
+            <strong id="m-category" class="text-slate-900 font-semibold mt-0.5 block">All</strong>
+          </div>
+        </div>
+
+        <!-- Merit & Eligibility Criteria -->
+        <div>
+          <h3 class="font-display font-bold text-slate-900 text-sm uppercase tracking-wider mb-1.5">Eligibility &amp; Merit Criteria</h3>
+          <p id="m-merit" class="text-slate-700 text-sm leading-relaxed bg-slate-50 p-4 rounded-2xl border border-slate-200/80"></p>
+        </div>
+
+        <!-- Documents Guidance -->
+        <div>
+          <h3 class="font-display font-bold text-slate-900 text-sm uppercase tracking-wider mb-1.5">Documents &amp; Verification Guidance</h3>
+          <p id="m-documents" class="text-slate-700 text-sm leading-relaxed bg-amber-50/60 p-4 rounded-2xl border border-amber-200/70"></p>
+        </div>
+
+        <!-- Official Portal Link -->
+        <div id="m-portal-box" class="p-4 rounded-2xl bg-slate-100 border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] font-bold uppercase text-slate-500 block">Official Application Portal</span>
+            <span id="m-portal-url" class="text-xs sm:text-sm font-mono font-semibold text-civic-indigo break-all"></span>
+          </div>
+          <a id="m-portal-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors inline-flex items-center justify-center gap-1.5 shrink-0">
+            <span>Open Official Portal</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+        </div>
+        <div id="m-no-portal-box" class="hidden p-4 rounded-2xl bg-slate-100 border border-slate-200 text-xs text-slate-600">
+          ℹ️ No individual online application portal applies (delivered via Anganwadi / awareness convergence).
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Updated Flask app.py Modal -->
+  <div id="flask-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/65 backdrop-blur-sm" role="dialog" aria-modal="true">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="sticky top-0 bg-civic-navy text-white px-6 py-4 flex items-center justify-between z-10">
+        <div>
+          <h2 class="font-display text-lg font-extrabold">Drop-in Flask `app.py` (Connects `recommender.py` + `yojana_sathi_final.csv`)</h2>
+          <p class="text-xs text-slate-300">Save this as `app.py` in your local `yojana_sathi_web` folder</p>
+        </div>
+        <button onclick="closeModal('flask-modal')" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">✕</button>
+      </div>
+      <div class="p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <span class="text-xs text-slate-600">Expects <code class="font-mono bg-slate-100 px-1 rounded">recommender.py</code> and <code class="font-mono bg-slate-100 px-1 rounded">dataset/yojana_sathi_final.csv</code> in the project directory.</span>
+          <div class="flex gap-2">
+            <button onclick="copyFlaskCode()" class="px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold">Copy Code</button>
+            <button onclick="downloadFlaskCode()" class="px-3.5 py-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-bold">Download `app.py`</button>
+          </div>
+        </div>
+        <pre id="flask-code-block" class="bg-slate-900 text-emerald-300 font-mono text-xs p-4 rounded-2xl overflow-x-auto leading-relaxed"></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2 bg-civic-navy text-white px-4 py-3 rounded-xl shadow-xl border border-white/15 text-xs sm:text-sm font-medium">
+    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+    <span id="toast-msg">Notification</span>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-civic-navy text-slate-300 border-t border-white/10 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <p><strong class="text-white">Yojana Sathi</strong> — Powered by 30 Verified Schemes (`YS001`–`YS030`) &amp; Rule-Based Eligibility Engine.</p>
+      <p>Verify final guidelines on official <span class="text-amber-300">.gov.in</span> portals before applying.</p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- EMBEDDED REAL DATASET (30 ROWS) & 1:1 PORT OF RECOMMENDER.PY          -->
+  <!-- ===================================================================== -->
+  <script>
+    const SCHEMES_DATA = [
+      {"Scheme_ID": "YS001", "Scheme_Name": "PM-KISAN", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Farmer (landholding farmer family)", "Education": "", "Merit_Criteria": "No merit test. Landholding farmer families with cultivable land in their name; Aadhaar-seeded bank account and e-KYC needed for payment. Excluded: income tax payers, Central/State Govt and PSU employees, constitutional post holders and other higher-income categories.", "Benefits": "Rs 6,000 per year in 3 equal instalments of Rs 2,000 by DBT.", "Documents": "Aadhaar/e-KYC; land ownership records; bank account details and IFSC. State authorities verify land and beneficiary details. Mobile number is useful for communication but should not be treated as a universal mandatory document. Do not collect Aadhaar or bank details in Yojana Sathi.", "Apply_Link": "https://pmkisan.gov.in/", "Disability": "", "Sector": "Agriculture & Farmers"},
+      {"Scheme_ID": "YS002", "Scheme_Name": "Pradhan Mantri Fasal Bima Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Farmer (incl. tenant farmers and sharecroppers)", "Education": "", "Merit_Criteria": "Farmers growing notified crops in notified areas of States/UTs implementing PMFBY, with insurable interest; loanee farmers enrolled via bank, non-loanee farmers can enrol voluntarily.", "Benefits": "Crop insurance against yield loss. Farmer pays max 2% (Kharif food and oilseed crops), 1.5% (Rabi food and oilseed crops), 5% (annual commercial/horticultural crops); balance premium shared 50:50 by Centre and State.", "Documents": "Aadhaar/e-KYC as applicable; bank account details; land records or proof of insurable cultivation interest; crop/sowing declaration or certificate. Tenant/sharecropper proof and any landowner consent depend on State rules and the notified crop/season. Confirm the current State notification and insurer/bank enrolment checklist.", "Apply_Link": "https://pmfby.gov.in/", "Disability": "", "Sector": "Agriculture & Farmers"},
+      {"Scheme_ID": "YS003", "Scheme_Name": "Pradhan Mantri Krishi Sinchai Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Farmer", "Education": "", "Merit_Criteria": "Individual benefit is the micro-irrigation (Per Drop More Crop) subsidy for farmers with cultivable land; delivered through State agriculture/horticulture departments (some States add top-up subsidy). Other components (AIBP, Har Khet Ko Pani, Watershed) are infrastructure and not individual benefits.", "Benefits": "Drip/sprinkler micro-irrigation subsidy: 55% of indicative unit cost for small and marginal farmers, 45% for other farmers; assistance up to 5 hectares per beneficiary.", "Documents": "No single nationwide applicant checklist is established in the cited central PDMC guidelines. State/UT agriculture or horticulture departments may ask for farmer identity, land/plot details, bank details and supplier/quotation or installation records. Confirm the State-specific application process before listing documents as mandatory.", "Apply_Link": "https://pmksy.gov.in/microirrigation/index.aspx", "Disability": "", "Sector": "Agriculture & Farmers"},
+      {"Scheme_ID": "YS004", "Scheme_Name": "Kisan Credit Card Scheme", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Farmer (incl. tenant farmers, sharecroppers, SHG/JLG members); allied activities (animal husbandry, fisheries)", "Education": "", "Merit_Criteria": "Credit limit is based on land holding, crops and scale of finance; issued by commercial banks, RRBs, small finance banks and cooperatives. Interest benefit needs timely repayment.", "Benefits": "Single-window short-term crop and allied credit; collateral-free loan up to Rs 2 lakh per borrower (from 01-Jan-2025); short-term loans up to Rs 3 lakh at 7% with extra 3% prompt-repayment incentive (effective 4%). Budget 2025-26 announced raising the limit to Rs 5 lakh (confirm current limit with lender).", "Documents": "Bank-specific KCC application form and KYC/identity/address proof; bank may also request landholding/cultivation or tenancy proof, crop details, and details of allied activities. Exact documents are set by the lending institution. Do not present one universal national checklist.", "Apply_Link": "https://fasalrin.gov.in/", "Disability": "", "Sector": "Agriculture & Farmers"},
+      {"Scheme_ID": "YS005", "Scheme_Name": "Soil Health Card Scheme", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Farmer", "Education": "", "Merit_Criteria": "All farmers with legal access to cultivable land (owned or leased); no income, age or category restriction.", "Benefits": "Free soil testing and a Soil Health Card with nutrient status and fertiliser recommendations; card issued once every 3 years.", "Documents": "The cited national scheme material does not establish a uniform individual document checklist. A farmer may be asked for name/contact and field or plot details to arrange soil sampling through the local agriculture department/soil-testing laboratory. Confirm local procedure.", "Apply_Link": "https://soilhealth.dac.gov.in/", "Disability": "", "Sector": "Agriculture & Farmers"},
+      {"Scheme_ID": "YS006", "Scheme_Name": "Pradhan Mantri Awas Yojana (Urban)", "State": "All India (Central) - urban areas (PMAY-U 2.0)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "EWS / LIG / MIG households", "Occupation": "", "Education": "", "Merit_Criteria": "PMAY-U 2.0 vertical-specific: EWS annual household income up to ₹3 lakh; LIG ₹3-6 lakh; MIG ₹6-9 lakh. No pucca house anywhere in India and no housing benefit under a Central/State scheme in the preceding 20 years. Do not apply one income ceiling across all verticals.", "Benefits": "PMAY-U 2.0: central assistance up to Rs 2.50 lakh per house (BLC/AHP, EWS); Interest Subsidy Scheme: 4% subsidy on home loan up to Rs 8 lakh (loan up to Rs 25 lakh), max subsidy Rs 1.80 lakh paid in 5 yearly instalments; Affordable Rental Housing.", "Documents": "Requirements vary by PMAY-U 2.0 vertical and application channel. Commonly requested: Aadhaar/identity details of family members, proof of residence, income self-declaration/certificate, bank account details and no-pucca-house/eligibility undertaking. BLC may require land ownership/land documents; ISS requires home-loan and property documents. Check the official portal's current checklist.", "Apply_Link": "https://pmaymis.gov.in/PMAYMIS2_2024/PmayDefault.aspx", "Disability": "", "Sector": "Housing & Financial Inclusion"},
+      {"Scheme_ID": "YS007", "Scheme_Name": "Pradhan Mantri Awas Yojana (Gramin)", "State": "All India (Central) - rural areas (PMAY-G)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "Rural households with housing deprivation", "Occupation": "", "Education": "", "Merit_Criteria": "Rural houseless households or households in kutcha/dilapidated houses, selected through prescribed Awaas+ / SECC-based identification, verification and Gram Sabha process. The cited exclusion rule refers to monthly household income above ₹15,000; do not convert this to a generic annual income cap in the simple Income_Limit field.", "Benefits": "Unit assistance Rs 1.20 lakh (plains) and Rs 1.30 lakh (NE/hilly States, J&K, Ladakh, difficult areas, IAP districts); Rs 12,000 for toilet; 90/95 person-days unskilled wages through rural employment guarantee convergence (confirm after MGNREGA replacement); minimum house size 25 sq m.", "Documents": "Requirements depend on survey/verification and State implementation. Commonly used records include Aadhaar/identity details of adult household members, ration card or household details, bank account details and land/household information. Beneficiary selection is based on the prescribed survey, verification and Gram Sabha process; do not treat this as a universal application-document list.", "Apply_Link": "https://pmayg.nic.in/netiay/home.aspx", "Disability": "", "Sector": "Housing & Financial Inclusion"},
+      {"Scheme_ID": "YS008", "Scheme_Name": "PM Jan Dhan Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "", "Education": "", "Merit_Criteria": "Indian resident without a basic bank account; existing eligible account may be converted to a PMJDY account. Minor account-opening rules depend on bank/RBI KYC procedures. Do not hard-code age 10 as a universal PMJDY eligibility rule.", "Benefits": "Zero-balance basic savings account (no minimum balance); free RuPay debit card with accident insurance cover Rs 2 lakh (Rs 1 lakh for accounts opened before 28-Aug-2018); overdraft up to Rs 10,000 subject to conditions; Bank Mitra access; DBT, insurance and pension eligibility.", "Documents": "For account opening, the bank follows RBI KYC rules: an officially valid identity/address document (or permitted small-account process), photograph and account-opening form. Aadhaar is not the only legally accepted KYC route. Exact requirements depend on the bank and applicant circumstances.", "Apply_Link": "https://pmjdy.gov.in/", "Disability": "", "Sector": "Housing & Financial Inclusion"},
+      {"Scheme_ID": "YS009", "Scheme_Name": "Pradhan Mantri Mudra Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Micro/small business owner (non-farm, non-corporate)", "Education": "", "Merit_Criteria": "Any Indian citizen with a business plan for a non-farm income-generating activity (manufacturing, processing, trading, services, allied agriculture such as dairy/poultry/beekeeping). Lender (bank/NBFC/MFI) appraisal applies; Tarun Plus only for borrowers who repaid a previous Tarun loan.", "Benefits": "Collateral-free loans: Shishu up to Rs 50,000; Kishore Rs 50,001-5 lakh; Tarun Rs 5-10 lakh; Tarun Plus Rs 10-20 lakh.", "Documents": "Lender-specific KYC and loan application; commonly requested identity/address proof, photographs, business/activity details or project report, bank statements and quotation/registration documents where relevant. Requirements vary by lender, loan amount and borrower profile. Do not treat Udyam registration as universally mandatory.", "Apply_Link": "https://www.mudra.org.in/", "Disability": "", "Sector": "Business & Skill Development"},
+      {"Scheme_ID": "YS010", "Scheme_Name": "Atal Pension Yojana", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": 40.0, "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Unorganised sector workers (target group)", "Education": "", "Merit_Criteria": "Savings bank or post office account holder aged 18-40 with auto-debit; any citizen who is or has been an income tax payer cannot join from 01-Oct-2022. Contribution needed for 20+ years.", "Benefits": "Guaranteed minimum monthly pension of Rs 1,000/2,000/3,000/4,000/5,000 from age 60 depending on contribution and joining age; benefit continues to spouse and then nominee.", "Documents": "Savings bank or post-office savings account details, APY registration/consent form and nominee/spouse details as required by the bank/post office. Aadhaar may be provided for identification/administrative convenience but is not stated here as a universal mandatory document. Enrolment is through a participating bank/post office.", "Apply_Link": "https://enps.nsdl.com/eNPS/NationalPensionSystem.html", "Disability": "", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS011", "Scheme_Name": "National Means-cum-Merit Scholarship Scheme", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "3,50,000", "Gender": "All", "Category": "All", "Occupation": "", "Education": "Studying Class 8 (selection test); scholarship for Class 9-12 in State Govt, Govt-aided or local body school", "Merit_Criteria": "Class VIII selection through the State/UT MAT and SAT examination; parental annual income not exceeding ₹3.5 lakh; minimum Class VII marks and relaxation as specified in current guidelines. Scholarship renewal and eligible school types follow the current NMMSS guidelines. Check active academic-year notice.", "Benefits": "Rs 12,000 per year (Rs 1,000 per month) from Class 9 to Class 12.", "Documents": "For NSP application/verification, commonly required: applicant and parent/guardian details, Aadhaar or permitted alternative identification, bank account details, school/institution details and marks/selection-test records. Income certificate and other proofs may be checked by the State/UT; follow the current year's official NMMSS and NSP instructions.", "Apply_Link": "https://scholarships.gov.in/", "Disability": "", "Sector": "Scholarships & Education"},
+      {"Scheme_ID": "YS012", "Scheme_Name": "Central Sector Scheme of Scholarship for College and University Students", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "4,50,000", "Gender": "All", "Category": "All", "Occupation": "", "Education": "Passed Class XII; regular UG/PG degree course (not distance mode); diploma students not eligible", "Merit_Criteria": "Above 80th percentile of successful candidates in the relevant stream of the Board in Class XII; must not receive any other scholarship or fee waiver.", "Benefits": "Rs 12,000 per year for first three years of graduation; Rs 20,000 per year for 4th and 5th year/post-graduation; up to 5 years.", "Documents": "Fresh applicants generally need Class XII marksheet, bank account details, Aadhaar or permitted alternative identification, and family-income certificate; institution verification and other documents follow the current NSP guidelines. Renewal requirements differ from fresh applications.", "Apply_Link": "https://scholarships.gov.in/", "Disability": "", "Sector": "Scholarships & Education"},
+      {"Scheme_ID": "YS013", "Scheme_Name": "Post-Matric Scholarship for SC Students", "State": "All India (Central) - implemented via States/UTs", "Min_Age": "", "Max_Age": "", "Income_Limit": "2,50,000", "Gender": "All", "Category": "SC", "Occupation": "", "Education": "Post-matriculation or post-secondary courses (incl. professional/technical) in recognised institutions in India", "Merit_Criteria": "Indian national belonging to Scheduled Castes of the State/UT of domicile, who passed Matric/Higher Secondary or above; parental income up to Rs 2.5 lakh. Ministry has told Parliament panel it plans to raise the ceiling to Rs 4.5 lakh (not yet confirmed as notified).", "Benefits": "Financial assistance covering course/tuition fee, academic allowance and maintenance allowance (rates vary by course group and day scholar/hosteller).", "Documents": "Commonly required: SC caste certificate, family-income certificate, previous examination marksheet, admission/fee details, bank account details and Aadhaar or permitted alternative identification. Exact documents and verification are controlled by the State/UT and current NSP instructions.", "Apply_Link": "https://scholarships.gov.in/", "Disability": "", "Sector": "Scholarships & Education"},
+      {"Scheme_ID": "YS014", "Scheme_Name": "Post-Matric Scholarship for OBC Students", "State": "All India (Central) - implemented via States/UTs", "Min_Age": "", "Max_Age": "", "Income_Limit": "2,50,000", "Gender": "All", "Category": "OBC, EBC, DNT", "Occupation": "", "Education": "Post-matriculation or post-secondary courses in recognised institutions in India", "Merit_Criteria": "Now run as PM-YASASVI Post-Matric Scholarship for OBC, EBC and DNT students; annual family income up to Rs 2.5 lakh (employed students: combined income with parents up to Rs 2.5 lakh).", "Benefits": "Financial assistance for post-matric education (tuition/course fee, hostel/maintenance and other expenses per scheme norms).", "Documents": "Commonly required: OBC/EBC/DNT community certificate as applicable, family-income certificate, previous examination marksheet, admission/fee details, bank account details and Aadhaar or permitted alternative identification. Exact documents and verification vary by State/UT and current NSP instructions.", "Apply_Link": "https://scholarships.gov.in/", "Disability": "", "Sector": "Scholarships & Education"},
+      {"Scheme_ID": "YS015", "Scheme_Name": "PM YASASVI Scholarship Scheme", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "2,50,000", "Gender": "All", "Category": "OBC, EBC, DNT", "Occupation": "", "Education": "Studying in Class 9 or Class 11", "Merit_Criteria": "Merit-based selection (about 15,000 scholarships); selection mode for 2026-27 (NTA test vs previous-year marks, reported minimum 60%) needs confirmation. Annual family income below Rs 2.5 lakh.", "Benefits": "Benefit amount and selection method depend on the specific PM-YASASVI sub-scheme and active-year notification. Do not use the unverified ₹75,000/₹1,25,000 amounts or a single common selection test/marks rule for all components.", "Documents": "Do not use one document list for every PM-YASASVI sub-scheme. For the applicable Top Class School Education component, follow the current official notification/portal. Likely supporting records include community certificate, income certificate, school/admission details, marks/selection record and bank details; confirm each item against the active-year guidelines before marking mandatory.", "Apply_Link": "https://scholarships.gov.in/", "Disability": "", "Sector": "Scholarships & Education"},
+      {"Scheme_ID": "YS016", "Scheme_Name": "Pradhan Mantri Matru Vandana Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "Female", "Category": "", "Occupation": "", "Education": "", "Merit_Criteria": "Eligible pregnant women and lactating mothers under PMMVY 2.0, subject to the current eligible-category conditions. The cited source set does not establish a universal minimum age of 19; remove that hard-coded age rule and follow current PMMVY guidelines.", "Benefits": "Rs 5,000 for first child in 2 instalments (Rs 3,000 after ANC; Rs 2,000 after childbirth registration and 14-week immunisation); Rs 6,000 for second child if girl in one instalment.", "Documents": "MCP/RCHI card or pregnancy/childbirth record; applicant identity/Aadhaar as required by current PMMVY rules; bank/post-office account details in the beneficiary's name; proof of eligibility category (where applicable); childbirth registration and immunisation details for the relevant instalment. Follow the current State/UT PMMVY portal checklist. Do not collect these personal records in Yojana Sathi.", "Apply_Link": "https://pmmvy.wcd.gov.in/", "Disability": "", "Sector": "Women & Child"},
+      {"Scheme_ID": "YS017", "Scheme_Name": "Sukanya Samriddhi Yojana", "State": "All India (Central)", "Min_Age": 0.0, "Max_Age": 9.0, "Income_Limit": "", "Gender": "Female", "Category": "All", "Occupation": "", "Education": "", "Merit_Criteria": "Girl child who is a resident Indian citizen and below 10 years on the date of opening; account opened by parent/legal guardian; one account per girl, max 2 per family (twins/triplets exception).", "Benefits": "Small-savings account for an eligible girl child below 10 years at account opening. Deposit limits, maturity and interest are governed by the current notified Sukanya Samriddhi Account Rules and quarterly Government interest notification; do not hard-code an interest rate.", "Documents": "Girl child's birth certificate; parent/legal guardian identity and address/KYC documents; account-opening form and photograph(s) as required by the post office/bank. Check the current India Post or authorised bank checklist.", "Apply_Link": "https://www.indiapost.gov.in/", "Disability": "", "Sector": "Women & Child"},
+      {"Scheme_ID": "YS018", "Scheme_Name": "Beti Bachao Beti Padhao", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "Female", "Category": "", "Occupation": "", "Education": "", "Merit_Criteria": "Awareness, advocacy and multi-sectoral campaign (component of Mission Shakti - Sambal, all districts); no individual application and no direct cash benefit. Targets girls under 18 years.", "Benefits": "Awareness, advocacy and multi-sectoral convergence programme to improve the value, protection, survival and education of the girl child. No individual cash benefit and no individual application.", "Documents": "Not applicable: Beti Bachao Beti Padhao is an awareness and convergence programme, not an individual benefit application. No individual applicant document checklist or direct cash benefit should be shown.", "Apply_Link": "", "Disability": "", "Sector": "Women & Child"},
+      {"Scheme_ID": "YS019", "Scheme_Name": "Mission Saksham Anganwadi and POSHAN 2.0", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "", "Occupation": "", "Education": "", "Merit_Criteria": "Universal self-selecting scheme through Anganwadi Centres: children 6 months-6 years, pregnant women, lactating mothers (till 6 months after childbirth) and adolescent girls 14-18 years only in Aspirational Districts and North-Eastern States.", "Benefits": "Supplementary nutrition (hot cooked meals/take-home ration), early childhood care and education (3-6 years), early stimulation (0-3 years), health and nutrition counselling at Anganwadi Centres.", "Documents": "Access is generally through the local Anganwadi Centre. The worker may record beneficiary and household details and request locally prescribed identity/age/pregnancy records for registration. There is no single public national applicant-document checklist in the cited source; confirm with the local Anganwadi/ICDS office.", "Apply_Link": "", "Disability": "", "Sector": "Women & Child"},
+      {"Scheme_ID": "YS020", "Scheme_Name": "Pradhan Mantri Ujjwala Yojana", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": "", "Income_Limit": "", "Gender": "Female", "Category": "Poor households (incl. SC/ST, PMAY-G, MBC households)", "Occupation": "", "Education": "", "Merit_Criteria": "Adult woman of a poor household (deprivation declaration) with no existing LPG connection from any OMC in the household.", "Benefits": "Deposit-free LPG connection in the woman's name; targeted subsidy Rs 300 per 14.2 kg refill (number of subsidised refills per year reported cut from 9 to 4 in 2026 - confirm).", "Documents": "PMUY application/KYC form; applicant's Aadhaar and adult family members' Aadhaar details as required; ration card or State/UT family-composition document; bank account details; and deprivation/eligibility declaration. If address differs, accepted address proof may be requested. Confirm current OMC/PMUY instructions.", "Apply_Link": "https://www.pmuy.gov.in/", "Disability": "", "Sector": "Women & Child"},
+      {"Scheme_ID": "YS021", "Scheme_Name": "Ayushman Bharat PM-JAY", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "", "Occupation": "", "Education": "", "Merit_Criteria": "Families identified through SECC 2011 deprivation/occupational criteria (rural and urban) and notified categories; no income cap. Separately, all citizens aged 70+ are eligible irrespective of socio-economic status (Ayushman Vay Vandana card). State participation to be confirmed.", "Benefits": "Cashless secondary and tertiary hospitalisation cover up to Rs 5 lakh per family per year at empanelled hospitals; 70+ citizens get Rs 5 lakh per year (top-up for already covered families).", "Documents": "Eligibility verification/e-KYC at an authorised PM-JAY/Ayushman enrolment point. Aadhaar or another accepted identity document and family/beneficiary identification details may be requested; 70+ enrolment has its own process. Do not assume a single document list for all State beneficiary databases. No medical records or identity documents should be uploaded to this prototype.", "Apply_Link": "https://pmjay.gov.in/", "Disability": "", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS022", "Scheme_Name": "Pradhan Mantri Suraksha Bima Yojana", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": 70.0, "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "", "Education": "", "Merit_Criteria": "Bank account holder aged 18-70 who consents to auto-debit; one-year accident insurance renewable yearly (cover period 1 June to 31 May).", "Benefits": "Rs 2 lakh on accidental death or permanent total disability; Rs 1 lakh on partial disability; premium Rs 20 per year.", "Documents": "Participating bank/post-office savings account details and consent/auto-debit authorisation for the annual premium. Nominee details may be requested by the bank. Follow the bank's current PMSBY enrolment/claim instructions.", "Apply_Link": "https://financialservices.gov.in/beta/en/schemes-overview", "Disability": "", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS023", "Scheme_Name": "Pradhan Mantri Jeevan Jyoti Bima Yojana", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": 50.0, "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "", "Education": "", "Merit_Criteria": "Bank account holder aged 18-50 with auto-debit; one-year life insurance renewable yearly (cover period 1 June to 31 May).", "Benefits": "Rs 2 lakh on death due to any reason; premium Rs 436 per year.", "Documents": "Participating bank/post-office savings account details and consent/auto-debit authorisation for the annual premium; nominee details as required. Follow the bank's current PMJJBY enrolment/claim instructions.", "Apply_Link": "https://financialservices.gov.in/beta/en/schemes-overview", "Disability": "", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS024", "Scheme_Name": "National Social Assistance Programme", "State": "All India (Central) - State top-ups vary", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "BPL households", "Occupation": "", "Education": "", "Merit_Criteria": "Eligibility is component-specific: IGNOAPS (old-age pension), IGNWPS (widow pension), IGNDPS (disability pension) and NFBS (family benefit on death of primary breadwinner). Age, BPL and disability conditions differ by component and State top-ups. Do not use one minimum age for the entire umbrella programme.", "Benefits": "Central assistance per month: IGNOAPS Rs 200 (60-79 yrs), Rs 500 (80+); IGNWPS Rs 300 (40-79), Rs 500 (80+); IGNDPS Rs 300 (18-79), Rs 500 (80+); NFBS Rs 20,000 one-time. States add top-up.", "Documents": "Component- and State-specific. Authorities may require age proof, BPL/poverty-status or domicile records, bank account details, death certificate for NFBS, widowhood proof for widow pension, or disability certificate for disability pension. The central NSAP source does not provide one common document checklist for all components; confirm with the State/UT.", "Apply_Link": "https://nsap.nic.in/", "Disability": "Required for IGNDPS component (80% or more disability)", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS025", "Scheme_Name": "Rashtriya Vayoshri Yojana", "State": "All India (Central)", "Min_Age": 60.0, "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "BPL (or monthly income up to Rs 15,000)", "Occupation": "", "Education": "", "Merit_Criteria": "Senior citizens aged 60+ with age-related disability/infirmity, subject to beneficiary assessment and current implementation criteria. The cited sources do not establish a universal annual income ceiling suitable for this field. Current scheme availability and distribution route require confirmation.", "Benefits": "Free physical aids and assisted-living devices (walking sticks, crutches, walkers, tripods/quad pods, hearing aids, wheelchairs, artificial dentures, spectacles); one year free maintenance by ALIMCO.", "Documents": "Eligibility and distribution are subject to current programme implementation/assessment camps. Potential records include age proof, identity/address proof and BPL or income proof, plus assessment of age-related disability/infirmity by the authorised team. Current availability and exact documents must be confirmed with the implementing agency before presenting this as an open application.", "Apply_Link": "https://socialjustice.gov.in/", "Disability": "Required (age-related disability/infirmity)", "Sector": "Social Security & Insurance"},
+      {"Scheme_ID": "YS026", "Scheme_Name": "PM Vishwakarma Scheme", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "", "Occupation": "Artisan/craftsperson in one of 18 traditional trades (self-employed, unorganised sector)", "Education": "", "Merit_Criteria": "Engaged in the trade on date of registration; should not have availed loans under similar Government credit schemes in recent years (check portal for exact conditions). Second loan needs repayment of first loan and digital transactions or advanced training. Scheme period 2023-24 to 2027-28.", "Benefits": "PM Vishwakarma certificate and ID card; skill training with Rs 500/day stipend; toolkit incentive up to Rs 15,000; collateral-free loans Rs 1 lakh (18 months) then Rs 2 lakh (30 months) at 5% interest; Re 1 per digital transaction (max 100/month); marketing support.", "Documents": "Registration is facilitated through the designated PM Vishwakarma channel/CSC. Common checks include Aadhaar-based identity verification, mobile-linked verification, bank account details and family/trade/occupation details. Trade-specific verification and declarations apply. Do not collect Aadhaar or bank numbers in Yojana Sathi.", "Apply_Link": "https://pmvishwakarma.gov.in/", "Disability": "", "Sector": "Business & Skill Development"},
+      {"Scheme_ID": "YS027", "Scheme_Name": "PM SVANidhi", "State": "All India (Central) - urban areas", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "", "Occupation": "Street vendor", "Education": "", "Merit_Criteria": "Street vendors with Certificate of Vending/ID card from Urban Local Body, or Letter of Recommendation (surveyed, left-out, census-town/peri-urban vendors). Next tranche needs timely repayment. Lending period extended to 31-Mar-2030.", "Benefits": "Collateral-free working capital loans: Rs 15,000 (12 months), Rs 25,000 (18 months), Rs 50,000 (36 months); interest subsidy on timely repayment; digital cashback up to Rs 1,600 per vendor; UPI-linked RuPay credit card (limit up to Rs 30,000) after repaying 2nd loan.", "Documents": "Certificate of Vending/ID card or Letter of Recommendation from the Urban Local Body/Town Vending Committee, plus lender KYC and bank account details. The exact application route and supporting documents depend on vendor category and ULB verification.", "Apply_Link": "https://pmsvanidhi.mohua.gov.in/", "Disability": "", "Sector": "Business & Skill Development"},
+      {"Scheme_ID": "YS028", "Scheme_Name": "Pradhan Mantri Kaushal Vikas Yojana", "State": "All India (Central)", "Min_Age": "", "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "", "Occupation": "", "Education": "As required for the chosen job role/course", "Merit_Criteria": "Eligibility depends on the active PMKVY component, job role, batch and training-provider guidelines. STT, special projects and RPL may have different age, education and experience requirements. Check the current Skill India Digital Hub/approved batch notice.", "Benefits": "Free short-term skill training with assessment and certification; RPL certification; 600+ new-age courses via Skill India Digital Hub.", "Documents": "Requirements vary by PMKVY component, job role and training provider. Candidate identity/Aadhaar verification, age/education or prior-experience evidence and bank details may be requested under the active batch guidelines. Do not hard-code one age band or one document list across STT, special projects and RPL.", "Apply_Link": "https://www.skillindiadigital.gov.in/", "Disability": "", "Sector": "Business & Skill Development"},
+      {"Scheme_ID": "YS029", "Scheme_Name": "Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) (VB-G RAM G)", "State": "All India (Central) - rural areas", "Min_Age": 18.0, "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "All", "Occupation": "Rural household member willing to do unskilled manual work", "Education": "", "Merit_Criteria": "Rural household adult members willing to undertake unskilled manual work, subject to the operative Act, registration and State implementation rules. The workbook's source notes describe transition from MGNREGA; verify current operational rules and job-card transition before public deployment.", "Benefits": "Statutory guarantee of 125 days of wage employment per household per financial year (earlier 100 days).", "Documents": "For rural employment registration, apply through the Gram Panchayat/local programme office. Household adult-member details, residence/household verification and photographs may be required under current rules. Job-card and worker-registration documents depend on the operative VB-G RAM G transition rules and State implementation; verify the current official process before use.", "Apply_Link": "https://rural.gov.in/", "Disability": "", "Sector": "Housing & Financial Inclusion"},
+      {"Scheme_ID": "YS030", "Scheme_Name": "Stand-Up India Scheme", "State": "All India (Central)", "Min_Age": 18.0, "Max_Age": "", "Income_Limit": "", "Gender": "All", "Category": "SC, ST (women entrepreneurs of any category also eligible)", "Occupation": "Entrepreneur setting up a greenfield enterprise", "Education": "", "Merit_Criteria": "Women entrepreneurs and SC/ST entrepreneurs establishing eligible greenfield enterprises, subject to current scheme/bank rules, borrower contribution and project appraisal. Cabinet continuation to 31-Mar-2031 is recorded in the cited PMINDIA source; verify revised operational guidelines with the bank.", "Benefits": "Composite or term loan above Rs 10 lakh up to Rs 1 crore (up to 85% of project cost); repayment up to 7 years incl. moratorium up to 18 months; margin money up to 15% in convergence with other schemes.", "Documents": "Bank-specific project/loan application; commonly required identity/address proof, caste certificate for SC/ST applicants, business/project report, quotations/cost estimates, proof of business location and bank statements. Exact documents and any revised conditions must be confirmed with the participating bank under the current Stand-Up India guidelines.", "Apply_Link": "https://www.standupmitra.in/", "Disability": "", "Sector": "Business & Skill Development"}
+    ];
+
+    // -------------------------------------------------------------------------
+    // EXACT PORT OF HELPER FUNCTIONS FROM recommender.py
+    // -------------------------------------------------------------------------
+    function clean(value) {
+      if (value === null || value === undefined) return "";
+      return String(value).trim().toLowerCase();
+    }
+
+    function isFilled(value) {
+      const c = clean(value);
+      return c !== "" && c !== "nan" && c !== "none" && c !== "null";
+    }
+
+    function getIncomeLimit(scheme) {
+      const value = String(scheme.Income_Limit || "");
+      const digits = value.replace(/[^0-9]/g, "");
+      if (!digits) return null;
+      const num = parseFloat(digits);
+      return isNaN(num) ? null : num;
+    }
+
+    function containsAny(text, words) {
+      const cText = clean(text);
+      return words.some(word => cText.includes(word));
+    }
+
+    function parseYesNo(value) {
+      const v = clean(value);
+      if (["yes", "y", "true", "1"].includes(v)) return true;
+      if (["no", "n", "false", "0"].includes(v)) return false;
+      return null;
+    }
+
+    function formatINR(num) {
+      return Number(num).toLocaleString("en-US", { maximumFractionDigits: 0 });
+    }
+
+    // -------------------------------------------------------------------------
+    // EXACT PORT OF recommend_schemes() FROM recommender.py
+    // -------------------------------------------------------------------------
+    function recommendSchemes({ age, state, category, occupation, education, rank, income = null, gender = null, disability = null }) {
+      const profile = {
+        age: Number(age),
+        state: clean(state),
+        category: clean(category),
+        occupation: clean(occupation),
+        education: clean(education),
+        rank: rank,
+        income: (income === "" || income === null || income === undefined || isNaN(Number(income))) ? null : Number(income),
+        gender: clean(gender),
+        disability: parseYesNo(disability)
+      };
+
+      function evaluateScheme(scheme) {
+        const matched = [];
+        const mismatched = [];
+        const unverified = [];
+
+        const match = (label) => matched.push(label);
+        const mismatch = (label) => mismatched.push(label);
+        const verify = (label) => unverified.push(label);
+        const manual = (label) => verify(label);
+
+        function checkAge(minimum = null, maximum = null) {
+          if (minimum === null && maximum === null) return;
+          if (minimum !== null && profile.age < minimum) {
+            mismatch(`Age must be at least ${minimum}`);
+          } else if (maximum !== null && profile.age > maximum) {
+            mismatch(`Age must not exceed ${maximum}`);
+          } else {
+            match("Age requirement");
+          }
+        }
+
+        function checkIncome(limit) {
+          if (limit === null) return;
+          if (profile.income === null) {
+            verify("Annual family income needs verification");
+          } else if (profile.income <= limit) {
+            match("Income requirement");
+          } else {
+            mismatch(`Annual income exceeds Rs ${formatINR(limit)}`);
+          }
+        }
+
+        function checkGender(required) {
+          if (!required || clean(required) === "all") return;
+          if (profile.gender === "") {
+            verify("Gender requirement");
+          } else if (profile.gender === clean(required)) {
+            match("Gender requirement");
+          } else {
+            mismatch(`Gender requirement: ${required}`);
+          }
+        }
+
+        function checkCategory(required) {
+          if (!required || clean(required) === "all") return;
+          const requiredCategories = String(required).split(/[,/]/).map(item => item.trim().toLowerCase());
+          const userCategory = profile.category;
+
+          if (!userCategory) {
+            verify("Category requirement");
+          } else if (requiredCategories.includes(userCategory)) {
+            match("Category requirement");
+          } else if (requiredCategories.includes("obc") && ["obc", "ebc", "dnt"].includes(userCategory)) {
+            match("Category requirement");
+          } else {
+            mismatch(`Required category: ${required}`);
+          }
+        }
+
+        function checkEducation(keywords, label) {
+          const userEducation = profile.education;
+          if (!userEducation) {
+            verify(label);
+            return;
+          }
+          if (containsAny(userEducation, keywords)) {
+            match(label);
+          } else {
+            verify(`Please verify ${label.toLowerCase()}`);
+          }
+        }
+
+        function checkOccupation(keywords, label) {
+          const userOccupation = profile.occupation;
+          if (!userOccupation) {
+            verify(label);
+            return;
+          }
+          if (containsAny(userOccupation, keywords)) {
+            match(label);
+          } else {
+            verify(`Confirm whether you also meet the ${label.toLowerCase()}`);
+          }
+        }
+
+        const schemeId = String(scheme.Scheme_ID);
+
+        // Exact YS001 through YS030 rules
+        if (schemeId === "YS001") {
+          checkOccupation(["farmer", "agriculture"], "Farmer status");
+          manual("Cultivable land ownership or eligible land records");
+          manual("Exclusion conditions such as income-tax payer status");
+          manual("Aadhaar-linked bank account and e-KYC");
+        } else if (schemeId === "YS002") {
+          checkOccupation(["farmer", "agriculture"], "Farmer status");
+          manual("Growing a notified crop in a notified area");
+          manual("Insurable cultivation interest and enrolment conditions");
+        } else if (schemeId === "YS003") {
+          checkOccupation(["farmer", "agriculture"], "Farmer status");
+          manual("Cultivable land and micro-irrigation eligibility");
+          manual("State agriculture department requirements");
+        } else if (schemeId === "YS004") {
+          checkOccupation(["farmer", "agriculture", "fisher", "fisheries", "animal husbandry", "dairy"], "Farmer or allied-activity status");
+          manual("Landholding, cultivation or allied-activity proof");
+          manual("Bank loan appraisal and credit requirements");
+        } else if (schemeId === "YS005") {
+          checkOccupation(["farmer", "agriculture"], "Farmer status");
+          manual("Legal access to cultivable land");
+          manual("Local soil-testing procedure");
+        } else if (schemeId === "YS006") {
+          manual("Urban household and applicable PMAY-U 2.0 vertical");
+          manual("EWS, LIG or MIG category based on annual household income");
+          manual("No pucca house anywhere in India");
+          manual("No housing benefit under another government scheme during the prescribed period");
+        } else if (schemeId === "YS007") {
+          manual("Rural household status");
+          manual("Houseless or kutcha/dilapidated house condition");
+          manual("Awaas+ or prescribed household identification");
+          manual("Gram Sabha and official beneficiary verification");
+        } else if (schemeId === "YS008") {
+          manual("Whether applicant already has a basic bank account");
+          manual("Indian residency and bank KYC requirements");
+        } else if (schemeId === "YS009") {
+          checkOccupation(["business", "entrepreneur", "shop", "trader", "manufacturer", "self employed"], "Micro or small business activity");
+          manual("Non-farm income-generating business plan");
+          manual("Lender appraisal and loan requirements");
+        } else if (schemeId === "YS010") {
+          checkAge(18, 40);
+          checkOccupation(["unorganised", "worker", "labour", "self employed", "vendor"], "Target-group occupation");
+          manual("Savings bank or post-office account");
+          manual("Auto-debit consent");
+          manual("Applicant must not be or have been an income-tax payer");
+        } else if (schemeId === "YS011") {
+          checkIncome(350000);
+          manual("Currently studying in Class VIII as a fresh applicant, OR studying in Class IX-XII with previous NMMSS selection in Class VIII");
+          manual("State/UT MAT and SAT selection test");
+          manual("Class VII marks and eligible school verification");
+        } else if (schemeId === "YS012") {
+          checkIncome(450000);
+          checkEducation(["class 12", "class xii", "passed class xii", "graduation", "undergraduate", "postgraduate", "degree"], "Class XII completion or eligible degree enrolment");
+          manual("Above 80th percentile in relevant Class XII board stream");
+          manual("Regular course and institution eligibility");
+          manual("Not receiving another scholarship or fee waiver");
+        } else if (schemeId === "YS013") {
+          checkCategory("SC");
+          checkIncome(250000);
+          checkEducation(["post matric", "post-matric", "class 11", "class 12", "graduation", "postgraduate", "diploma", "degree"], "Post-matriculation education");
+          manual("Recognised institution and domicile requirements");
+        } else if (schemeId === "YS014") {
+          checkCategory("OBC, EBC, DNT");
+          checkIncome(250000);
+          checkEducation(["post matric", "post-matric", "class 11", "class 12", "graduation", "postgraduate", "diploma", "degree"], "Post-matriculation education");
+          manual("Recognised institution and State/UT requirements");
+        } else if (schemeId === "YS015") {
+          checkCategory("OBC, EBC, DNT");
+          checkIncome(250000);
+          checkEducation(["class 9", "class ix", "class 11", "class xi"], "Class IX or Class XI study requirement");
+          manual("Applicable PM-YASASVI component and active-year selection rules");
+        } else if (schemeId === "YS016") {
+          checkGender("Female");
+          manual("Eligible pregnancy or childbirth condition");
+          manual("Applicable PMMVY 2.0 eligible-category conditions");
+          manual("Current State/UT beneficiary verification");
+        } else if (schemeId === "YS017") {
+          checkAge(0, 9);
+          checkGender("Female");
+          manual("Account must be opened by parent or legal guardian");
+          manual("Girl child residency and family account conditions");
+        } else if (schemeId === "YS018") {
+          manual("Awareness and convergence programme. No individual application or direct cash benefit.");
+        } else if (schemeId === "YS019") {
+          manual("Eligible child, pregnant woman, lactating mother or adolescent girl beneficiary category");
+          manual("Age and location-specific Anganwadi eligibility");
+          manual("Local Anganwadi Centre registration");
+        } else if (schemeId === "YS020") {
+          checkAge(18, null);
+          checkGender("Female");
+          manual("Applicant belongs to an eligible poor household");
+          manual("No existing LPG connection in the household");
+        } else if (schemeId === "YS021") {
+          if (profile.age >= 70) {
+            match("Age requirement for Ayushman Vay Vandana route");
+          } else {
+            manual("Check eligibility in the official PM-JAY beneficiary database");
+          }
+          manual("State-specific beneficiary database and enrolment rules");
+        } else if (schemeId === "YS022") {
+          checkAge(18, 70);
+          manual("Participating bank or post-office savings account");
+          manual("Consent for annual premium auto-debit");
+        } else if (schemeId === "YS023") {
+          checkAge(18, 50);
+          manual("Participating bank or post-office savings account");
+          manual("Consent for annual premium auto-debit");
+        } else if (schemeId === "YS024") {
+          manual("Select applicable component: old-age, widow, disability or family benefit");
+          manual("Component-specific age and BPL requirements");
+          manual("State-specific eligibility and verification");
+        } else if (schemeId === "YS025") {
+          checkAge(60, null);
+          manual("BPL or prescribed income eligibility");
+          manual("Age-related disability or infirmity assessment");
+          manual("Current implementation and distribution availability");
+        } else if (schemeId === "YS026") {
+          checkAge(18, null);
+          checkOccupation(["artisan", "craftsperson", "carpenter", "blacksmith", "potter", "tailor", "barber", "cobbler", "mason", "goldsmith", "washerman"], "Traditional artisan or craftsperson activity");
+          manual("Occupation must be one of the 18 notified trades");
+          manual("Previous government loan and family eligibility conditions");
+        } else if (schemeId === "YS027") {
+          checkOccupation(["vendor", "street vendor", "hawker", "street hawker"], "Street-vendor activity");
+          manual("Certificate of Vending, vendor ID or Letter of Recommendation");
+          manual("Urban Local Body verification");
+        } else if (schemeId === "YS028") {
+          manual("Eligibility for selected PMKVY component");
+          manual("Age, education and experience requirements for the selected job role");
+          manual("Availability of an approved training batch");
+        } else if (schemeId === "YS029") {
+          checkAge(18, null);
+          manual("Rural household membership");
+          manual("Willingness to undertake unskilled manual work");
+          manual("Current State registration and operative rules");
+        } else if (schemeId === "YS030") {
+          checkAge(18, null);
+          const userGender = profile.gender;
+          const userCategory = profile.category;
+
+          if (userGender === "female") {
+            match("Woman entrepreneur category");
+          } else if (["sc", "st"].includes(userCategory)) {
+            match("SC/ST entrepreneur category");
+          } else if (userGender && userCategory) {
+            mismatch("Applicant must be a woman or belong to SC/ST category");
+          } else {
+            manual("Woman or SC/ST entrepreneur eligibility");
+          }
+
+          checkOccupation(["entrepreneur", "business", "business owner", "self employed"], "Entrepreneurial activity");
+          manual("Greenfield enterprise and bank project appraisal");
+        } else {
+          manual("Scheme-specific eligibility rules are not configured");
+        }
+
+        // Result Calculation
+        const checked = matched.length + mismatched.length;
+        const total = matched.length + mismatched.length + unverified.length;
+        const matchRate = checked > 0 ? Math.round((matched.length / checked) * 10000) / 100 : 0;
+        const coverage = total > 0 ? Math.round((checked / total) * 10000) / 100 : 0;
+
+        let status = "";
+        if (mismatched.length > 0) {
+          status = "Not a Match";
+        } else if (unverified.length > 0) {
+          status = "Needs Verification";
+        } else {
+          status = "All Checked Criteria Matched";
+        }
+
+        let explanation = "";
+        if (mismatched.length > 0) {
+          explanation = "Some applicable eligibility conditions do not match your profile. " + mismatched.join("; ");
+          if (unverified.length > 0) {
+            explanation += ". Other conditions still need verification.";
+          }
+        } else if (unverified.length > 0) {
+          if (matched.length > 0) {
+            explanation = "Your profile matches the criteria we could check. However, some important eligibility conditions still need verification.";
+          } else {
+            explanation = "The available profile information is not enough to confirm eligibility. Please verify the conditions listed below.";
+          }
+        } else {
+          explanation = "All applicable criteria configured for this scheme were matched. Verify the official guidelines before applying.";
+        }
+
+        return {
+          Scheme_ID: scheme.Scheme_ID,
+          Scheme: scheme.Scheme_Name,
+          State: scheme.State,
+          Sector: scheme.Sector,
+          Matched_List: matched,
+          Matched_Criteria: matched.length,
+          Mismatched_Criteria: mismatched.length,
+          Unverified_Criteria: unverified.length,
+          Total_Criteria: total,
+          Checked_Criteria_Match_Rate: `${matchRate}%`,
+          Verification_Coverage: `${checked}/${total} (${coverage}%)`,
+          Coverage_Numeric: coverage,
+          Status: status,
+          Explanation: explanation,
+          Missing_Information: unverified,
+          Mismatches: mismatched,
+          Benefits: scheme.Benefits || "",
+          Documents: scheme.Documents || "",
+          Apply_Link: scheme.Apply_Link || "",
+          Raw: scheme
+        };
+      }
+
+      const recommendations = SCHEMES_DATA.map(evaluateScheme);
+
+      const statusPriority = {
+        "All Checked Criteria Matched": 1,
+        "Needs Verification": 2,
+        "Not a Match": 3
+      };
+
+      recommendations.sort((a, b) => {
+        const pDiff = (statusPriority[a.Status] || 4) - (statusPriority[b.Status] || 4);
+        if (pDiff !== 0) return pDiff;
+        if (b.Matched_Criteria !== a.Matched_Criteria) return b.Matched_Criteria - a.Matched_Criteria;
+        if (a.Mismatched_Criteria !== b.Mismatched_Criteria) return a.Mismatched_Criteria - b.Mismatched_Criteria;
+        return b.Coverage_Numeric - a.Coverage_Numeric;
+      });
+
+      return recommendations;
+    }
+
+    // -------------------------------------------------------------------------
+    // UI STATE & VIEW CONTROLLERS
+    // -------------------------------------------------------------------------
+    let currentView = "home";
+    let lastProfile = null;
+    let lastResults = [];
+    let activeResultTab = "ALL";
+    let activeExploreSector = "All";
+
+    const SECTORS = [
+      "All",
+      "Agriculture & Farmers",
+      "Scholarships & Education",
+      "Women & Child",
+      "Social Security & Insurance",
+      "Housing & Financial Inclusion",
+      "Business & Skill Development"
+    ];
+
+    function navigateTo(view) {
+      currentView = view;
+      document.querySelectorAll(".view-section").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById(`view-${view}`);
+      if (target) target.classList.remove("hidden");
+
+      document.querySelectorAll(".nav-link, .nav-link-mobile").forEach(btn => {
+        if (btn.dataset.nav === view) {
+          btn.classList.add("bg-white/15", "text-amber-300", "font-semibold");
+          btn.classList.remove("text-slate-200");
+        } else {
+          btn.classList.remove("bg-white/15", "text-amber-300", "font-semibold");
+          btn.classList.add("text-slate-200");
+        }
+      });
+
+      if (view === "explore") {
+        renderExplorePills();
+        renderExploreDirectory();
+      } else if (view === "results" && lastResults.length === 0) {
+        // Run default test persona from recommender.py so Results tab always shows real output
+        runPresetPersona("hp_student");
+        return;
+      }
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+      document.getElementById("menu-icon-open").classList.toggle("hidden");
+      document.getElementById("menu-icon-close").classList.toggle("hidden");
+    }
+
+    function setOccupation(val) {
+      document.getElementById("f-occupation").value = val;
+    }
+
+    function setEducation(val) {
+      document.getElementById("f-education").value = val;
+    }
+
+    const PRESETS = {
+      hp_student: {
+        age: 18,
+        state: "Himachal Pradesh",
+        category: "General",
+        gender: "Female",
+        income: 200000,
+        occupation: "Student",
+        education: "Passed Class 10th, currently enrolled in Class 11th",
+        rank: "1500",
+        disability: "No"
+      },
+      small_farmer: {
+        age: 42,
+        state: "Uttar Pradesh",
+        category: "OBC",
+        gender: "Male",
+        income: 120000,
+        occupation: "Farmer / Agriculture",
+        education: "Class 10th",
+        rank: "",
+        disability: "No"
+      },
+      woman_entrepreneur: {
+        age: 32,
+        state: "Karnataka",
+        category: "General",
+        gender: "Female",
+        income: 350000,
+        occupation: "Business / Entrepreneur",
+        education: "Graduation / Degree",
+        rank: "",
+        disability: "No"
+      },
+      senior_citizen: {
+        age: 72,
+        state: "Maharashtra",
+        category: "General",
+        gender: "Male",
+        income: 100000,
+        occupation: "Senior Citizen / Retired",
+        education: "Class 12th",
+        rank: "",
+        disability: "Yes"
+      }
+    };
+
+    function fillFormPreset(key) {
+      const p = PRESETS[key];
+      if (!p) return;
+      document.getElementById("f-age").value = p.age;
+      document.getElementById("f-state").value = p.state;
+      document.getElementById("f-category").value = p.category;
+      document.getElementById("f-gender").value = p.gender;
+      document.getElementById("f-income").value = p.income;
+      document.getElementById("f-occupation").value = p.occupation;
+      document.getElementById("f-education").value = p.education;
+      document.getElementById("f-rank").value = p.rank;
+      document.getElementById("f-disability").value = p.disability;
+      showToast("Preset profile loaded into form");
+    }
+
+    function runPresetPersona(key) {
+      fillFormPreset(key);
+      const p = PRESETS[key];
+      executeEvaluation(p);
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const profile = {
+        age: parseInt(document.getElementById("f-age").value, 10),
+        state: document.getElementById("f-state").value,
+        category: document.getElementById("f-category").value,
+        gender: document.getElementById("f-gender").value,
+        income: document.getElementById("f-income").value,
+        occupation: document.getElementById("f-occupation").value,
+        education: document.getElementById("f-education").value,
+        rank: document.getElementById("f-rank").value,
+        disability: document.getElementById("f-disability").value
+      };
+      executeEvaluation(profile);
+    }
+
+    function executeEvaluation(profile) {
+      lastProfile = profile;
+      lastResults = recommendSchemes(profile);
+      activeResultTab = "ALL";
+      document.getElementById("nav-results-badge").classList.remove("hidden");
+      renderResultsView();
+      navigateTo("results");
+    }
+
+    function renderResultsView() {
+      if (!lastProfile) return;
+
+      // Render Profile Pills
+      const incomeDisplay = (lastProfile.income !== "" && lastProfile.income !== null && !isNaN(Number(lastProfile.income)))
+        ? `₹${formatINR(lastProfile.income)}/yr`
+        : "Not Provided";
+
+      const pills = [
+        `Age: ${lastProfile.age}`,
+        `State: ${lastProfile.state}`,
+        `Category: ${lastProfile.category}`,
+        `Gender: ${lastProfile.gender || "Unspecified"}`,
+        `Income: ${incomeDisplay}`,
+        `Occupation: ${lastProfile.occupation || "Unspecified"}`,
+        `Education: ${lastProfile.education || "Unspecified"}`,
+        `Disability: ${lastProfile.disability || "No"}`
+      ];
+
+      document.getElementById("results-profile-pills").innerHTML = pills.map(t => `
+        <span class="px-3 py-1 rounded-xl bg-white/10 border border-white/15 text-xs font-medium text-slate-100">${t}</span>
+      `).join("");
+
+      // Counts for filter tabs
+      const countAll = lastResults.length;
+      const countExact = lastResults.filter(r => r.Status === "All Checked Criteria Matched").length;
+      const countVerify = lastResults.filter(r => r.Status === "Needs Verification").length;
+      const countNoMatch = lastResults.filter(r => r.Status === "Not a Match").length;
+
+      const tabs = [
+        { key: "ALL", label: `All Schemes (${countAll})` },
+        { key: "All Checked Criteria Matched", label: `All Checked Criteria Matched (${countExact})` },
+        { key: "Needs Verification", label: `Needs Verification (${countVerify})` },
+        { key: "Not a Match", label: `Not a Match (${countNoMatch})` }
+      ];
+
+      document.getElementById("results-filter-tabs").innerHTML = tabs.map(tab => {
+        const isActive = activeResultTab === tab.key;
+        return `
+          <button onclick="setResultTab('${tab.key}')"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
+              isActive
+                ? "bg-civic-navy text-white shadow-sm"
+                : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+            }">
+            ${tab.label}
+          </button>
+        `;
+      }).join("");
+
+      const visible = activeResultTab === "ALL"
+        ? lastResults
+        : lastResults.filter(r => r.Status === activeResultTab);
+
+      const listEl = document.getElementById("results-list");
+      if (visible.length === 0) {
+        listEl.innerHTML = `
+          <div class="bg-white rounded-3xl border border-slate-200 p-8 text-center text-slate-600">
+            <p class="font-bold text-slate-900">No schemes in this status category for the current profile.</p>
+            <button onclick="setResultTab('ALL')" class="mt-3 px-4 py-2 rounded-xl bg-civic-navy text-white text-xs font-bold">View All 30 Evaluated Schemes</button>
+          </div>
+        `;
+        return;
+      }
+
+      listEl.innerHTML = visible.map(item => {
+        let badgeStyle = "bg-amber-100 text-amber-800 border-amber-200";
+        let borderAccent = "border-slate-200";
+        if (item.Status === "All Checked Criteria Matched") {
+          badgeStyle = "bg-emerald-100 text-emerald-800 border-emerald-200";
+          borderAccent = "border-emerald-300";
+        } else if (item.Status === "Not a Match") {
+          badgeStyle = "bg-rose-100 text-rose-800 border-rose-200";
+          borderAccent = "border-slate-200/80 opacity-90";
+        }
+
+        const matchedTags = item.Matched_List.map(m => `
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 text-xs font-medium">
+            ✓ ${m}
+          </span>
+        `).join("");
+
+        const mismatchTags = item.Mismatches.map(m => `
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200 text-xs font-semibold">
+            ✕ ${m}
+          </span>
+        `).join("");
+
+        const verifyTags = item.Missing_Information.map(v => `
+          <li class="flex items-start gap-2 text-xs text-amber-950">
+            <span class="text-amber-600 font-bold mt-0.5">•</span>
+            <span>${v}</span>
+          </li>
+        `).join("");
+
+        return `
+          <article class="bg-white rounded-3xl border ${borderAccent} shadow-sm hover:shadow-md transition-shadow p-6 sm:p-7 space-y-4">
+            <!-- Header Row -->
+            <div class="flex flex-col md:flex-row md:items-start justify-between gap-3">
+              <div>
+                <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                  <span class="px-2.5 py-0.5 rounded-md bg-slate-100 text-civic-navy font-mono text-xs font-bold">${item.Scheme_ID}</span>
+                  <span class="px-2.5 py-0.5 rounded-full border ${badgeStyle} text-xs font-bold">${item.Status}</span>
+                  <span class="text-xs text-slate-500">${item.State}</span>
+                </div>
+                <h2 class="font-display text-lg sm:text-xl font-extrabold text-slate-900">${item.Scheme}</h2>
+              </div>
+
+              <!-- Recommender Metrics -->
+              <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-mono shrink-0">
+                <span class="px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-800 border border-emerald-200 font-semibold">Matched: ${item.Matched_Criteria}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-rose-50 text-rose-800 border border-rose-200 font-semibold">Mismatched: ${item.Mismatched_Criteria}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 font-semibold">Unverified: ${item.Unverified_Criteria}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 border border-slate-200 font-semibold">Match Rate: ${item.Checked_Criteria_Match_Rate}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-indigo-50 text-civic-indigo border border-indigo-200 font-semibold">Coverage: ${item.Verification_Coverage}</span>
+              </div>
+            </div>
+
+            <!-- Engine Explanation -->
+            <p class="text-sm text-slate-700 bg-slate-50 px-4 py-3 rounded-2xl border border-slate-200/80 leading-relaxed">
+              <strong class="text-slate-900">Assessment:</strong> ${item.Explanation}
+            </p>
+
+            <!-- Matched / Mismatched Chips -->
+            ${(matchedTags || mismatchTags) ? `
+              <div class="flex flex-wrap gap-2">
+                ${matchedTags}
+                ${mismatchTags}
+              </div>
+            ` : ""}
+
+            <!-- Missing Information / Needs Verification Box -->
+            ${item.Missing_Information.length > 0 ? `
+              <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200/80">
+                <p class="text-xs font-bold uppercase tracking-wider text-amber-900 mb-1.5">Conditions Requiring Manual / Official Verification (${item.Unverified_Criteria})</p>
+                <ul class="space-y-1">
+                  ${verifyTags}
+                </ul>
+              </div>
+            ` : ""}
+
+            <!-- Benefits Summary -->
+            <div class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <strong class="text-teal-800">Benefits:</strong> ${item.Benefits}
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+              <button onclick="openSchemeModal('${item.Scheme_ID}', '${item.Status}')" class="px-4 py-2.5 rounded-xl bg-civic-navy hover:bg-civic-indigo text-white text-xs sm:text-sm font-semibold transition-colors">
+                View Merit Criteria &amp; Documents
+              </button>
+              ${item.Apply_Link ? `
+                <a href="${item.Apply_Link}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs sm:text-sm font-bold transition-colors inline-flex items-center gap-1.5">
+                  <span>Official Portal</span>
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              ` : `<span class="text-xs text-slate-400 italic">No individual online application link</span>`}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function setResultTab(tabKey) {
+      activeResultTab = tabKey;
+      renderResultsView();
+    }
+
+    // -------------------------------------------------------------------------
+    // EXPLORE ALL 30 SCHEMES DIRECTORY
+    // -------------------------------------------------------------------------
+    function renderExplorePills() {
+      document.getElementById("explore-sector-pills").innerHTML = SECTORS.map(sec => {
+        const active = sec === activeExploreSector;
+        return `
+          <button onclick="selectExploreSector('${sec}')"
+            class="px-4 py-2 rounded-full text-xs sm:text-sm font-semibold whitespace-nowrap transition-all ${
+              active
+                ? "bg-civic-navy text-white shadow-sm"
+                : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+            }">
+            ${sec}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectExploreSector(sec) {
+      activeExploreSector = sec;
+      renderExplorePills();
+      renderExploreDirectory();
+    }
+
+    function resetExploreFilters() {
+      activeExploreSector = "All";
+      document.getElementById("explore-search").value = "";
+      renderExplorePills();
+      renderExploreDirectory();
+    }
+
+    function renderExploreDirectory() {
+      const q = (document.getElementById("explore-search").value || "").trim().toLowerCase();
+      const filtered = SCHEMES_DATA.filter(s => {
+        const matchSector = activeExploreSector === "All" || s.Sector === activeExploreSector;
+        const matchQuery = !q ||
+          s.Scheme_ID.toLowerCase().includes(q) ||
+          s.Scheme_Name.toLowerCase().includes(q) ||
+          s.Benefits.toLowerCase().includes(q) ||
+          s.Merit_Criteria.toLowerCase().includes(q) ||
+          s.Occupation.toLowerCase().includes(q);
+        return matchSector && matchQuery;
+      });
+
+      document.getElementById("explore-count").textContent = filtered.length;
+      const resetBtn = document.getElementById("explore-reset-btn");
+      if (activeExploreSector !== "All" || q) resetBtn.classList.remove("hidden");
+      else resetBtn.classList.add("hidden");
+
+      const grid = document.getElementById("explore-grid");
+      grid.innerHTML = filtered.map(s => {
+        const ageText = (isFilled(s.Min_Age) || isFilled(s.Max_Age))
+          ? `${isFilled(s.Min_Age) ? Number(s.Min_Age) : 0}–${isFilled(s.Max_Age) ? Number(s.Max_Age) : "100+"} yrs`
+          : "All Ages";
+        const incText = isFilled(s.Income_Limit) ? `≤ ₹${s.Income_Limit}` : "No single cap";
+
+        return `
+          <article class="bg-white rounded-3xl border border-slate-200/90 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between overflow-hidden">
+            <div class="p-6 space-y-3.5">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded-md bg-civic-navy text-white font-mono text-xs font-bold">${s.Scheme_ID}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-indigo-50 text-civic-indigo text-[11px] font-bold">${s.Sector}</span>
+              </div>
+
+              <div>
+                <h3 class="font-display text-lg font-extrabold text-slate-900 leading-snug">${s.Scheme_Name}</h3>
+                <p class="text-xs text-slate-500 mt-0.5">${s.State}</p>
+              </div>
+
+              <div class="p-3.5 rounded-2xl bg-teal-50/80 border border-teal-200/70">
+                <p class="text-[11px] font-bold uppercase tracking-wider text-teal-800 mb-0.5">Benefits</p>
+                <p class="text-xs sm:text-sm font-medium text-slate-900 line-clamp-3 leading-relaxed">${s.Benefits}</p>
+              </div>
+
+              <div class="flex flex-wrap gap-1.5 pt-1 text-[11px] font-medium">
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Age: ${ageText}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Income: ${incText}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Gender: ${s.Gender || "All"}</span>
+              </div>
+            </div>
+
+            <div class="px-6 py-4 bg-slate-50 border-t border-slate-100 flex items-center gap-2">
+              <button onclick="openSchemeModal('${s.Scheme_ID}')" class="flex-1 py-2.5 px-3 rounded-xl bg-civic-navy hover:bg-civic-indigo text-white font-semibold text-xs transition-colors">
+                Full Criteria &amp; Docs
+              </button>
+              ${s.Apply_Link ? `
+                <a href="${s.Apply_Link}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition-colors">
+                  Portal ↗
+                </a>
+              ` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // -------------------------------------------------------------------------
+    // SCHEME DETAIL MODAL
+    // -------------------------------------------------------------------------
+    function openSchemeModal(schemeId, statusText = "") {
+      const s = SCHEMES_DATA.find(item => item.Scheme_ID === schemeId);
+      if (!s) return;
+
+      document.getElementById("m-id").textContent = s.Scheme_ID;
+      document.getElementById("m-state").textContent = s.State;
+      document.getElementById("m-title").textContent = s.Scheme_Name;
+      document.getElementById("m-benefits").textContent = s.Benefits;
+      document.getElementById("m-merit").textContent = s.Merit_Criteria;
+      document.getElementById("m-documents").textContent = s.Documents;
+
+      const statusBadge = document.getElementById("m-status-badge");
+      if (statusText) {
+        statusBadge.textContent = statusText;
+        statusBadge.classList.remove("hidden");
+        statusBadge.className = "px-2.5 py-0.5 rounded-full text-xs font-bold " + (
+          statusText === "All Checked Criteria Matched"
+            ? "bg-emerald-400 text-civic-navy"
+            : statusText === "Needs Verification"
+              ? "bg-amber-300 text-civic-navy"
+              : "bg-rose-400 text-white"
+        );
+      } else {
+        statusBadge.classList.add("hidden");
+      }
+
+      document.getElementById("m-age").textContent = (isFilled(s.Min_Age) || isFilled(s.Max_Age))
+        ? `${isFilled(s.Min_Age) ? Number(s.Min_Age) : 0} – ${isFilled(s.Max_Age) ? Number(s.Max_Age) : "100+"} yrs`
+        : "Not restricted";
+      document.getElementById("m-income").textContent = isFilled(s.Income_Limit) ? `Up to ₹${s.Income_Limit}` : "See criteria";
+      document.getElementById("m-gender").textContent = s.Gender || "All";
+      document.getElementById("m-category").textContent = s.Category || "All";
+
+      const portalBox = document.getElementById("m-portal-box");
+      const noPortalBox = document.getElementById("m-no-portal-box");
+      if (s.Apply_Link) {
+        portalBox.classList.remove("hidden");
+        noPortalBox.classList.add("hidden");
+        document.getElementById("m-portal-url").textContent = s.Apply_Link;
+        document.getElementById("m-portal-btn").href = s.Apply_Link;
+      } else {
+        portalBox.classList.add("hidden");
+        noPortalBox.classList.remove("hidden");
+      }
+
+      const modal = document.getElementById("scheme-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeModal(id) {
+      const modal = document.getElementById(id);
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // -------------------------------------------------------------------------
+    // UPDATED FLASK APP.PY GENERATOR
+    // -------------------------------------------------------------------------
+    const FLASK_APP_PY_CODE = `from flask import Flask, render_template, request
+from recommender import recommend_schemes, load_dataset
+
+app = Flask(__name__)
+
+@app.route("/")
+def index():
+    return render_template("index.html")
+
+@app.route("/find", methods=["GET", "POST"])
+def find():
+    if request.method == "POST":
+        age = int(request.form.get("age", 18))
+        state = request.form.get("state", "")
+        category = request.form.get("category", "")
+        occupation = request.form.get("occupation", "")
+        education = request.form.get("education", "")
+        rank = request.form.get("rank", "")
+        raw_income = request.form.get("income", "").strip()
+        income = float(raw_income) if raw_income else None
+        gender = request.form.get("gender", "")
+        disability = request.form.get("disability", "No")
+
+        recommendations = recommend_schemes(
+            age=age,
+            state=state,
+            category=category,
+            occupation=occupation,
+            education=education,
+            rank=rank,
+            income=income,
+            gender=gender,
+            disability=disability
+        )
+
+        profile = {
+            "age": age,
+            "state": state,
+            "category": category,
+            "occupation": occupation,
+            "education": education,
+            "income": income,
+            "gender": gender,
+            "disability": disability
+        }
+        return render_template("results.html", results=recommendations, profile=profile)
+
+    return render_template("find.html")
+
+@app.route("/explore")
+def explore():
+    df = load_dataset()
+    schemes = df.to_dict(orient="records")
+    return render_template("explore.html", schemes=schemes)
+
+@app.route("/about")
+def about():
+    return render_template("about.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)
+`;
+
+    function openFlaskCodeModal() {
+      document.getElementById("flask-code-block").textContent = FLASK_APP_PY_CODE;
+      const modal = document.getElementById("flask-modal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function copyFlaskCode() {
+      const ta = document.createElement("textarea");
+      ta.value = FLASK_APP_PY_CODE;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("Updated app.py copied to clipboard");
+    }
+
+    function downloadFlaskCode() {
+      const blob = new Blob([FLASK_APP_PY_CODE], { type: "text/x-python" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "app.py";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("Downloading updated app.py");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = msg;
+      el.classList.remove("hidden");
+      el.classList.add("flex");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.add("hidden");
+        el.classList.remove("flex");
+      }, 2800);
+    }
+
+    // Close modals on backdrop click or Escape
+    ["scheme-modal", "flask-modal"].forEach(id => {
+      document.getElementById(id).addEventListener("click", function (e) {
+        if (e.target === this) closeModal(id);
+      });
+    });
+    document.addEventListener("keydown", e => {
+      if (e.key === "Escape") {
+        closeModal("scheme-modal");
+        closeModal("flask-modal");
+      }
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      navigateTo("home");
+    });
+  </script>
+</body>
+</html>
