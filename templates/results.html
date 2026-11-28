@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+
+{% block title %}Your Recommendations | Yojana Sathi{% endblock %}
+
+{% block content %}
+
+<section class="results-section">
+
+    <div class="results-heading">
+        <h1>Your scheme results</h1>
+        <p>Here are the government schemes evaluated using your profile.</p>
+    </div>
+
+    {% for scheme in recommendations %}
+
+    <div class="result-card">
+
+        <div class="result-top">
+
+            <div>
+                <h2>{{ scheme["Scheme"] }}</h2>
+
+                {% if scheme["Status"] == "All Checked Criteria Matched" %}
+                    <span class="status-badge matched">All Checked Criteria Matched</span>
+
+                {% elif scheme["Status"] == "Needs Verification" %}
+                    <span class="status-badge verification">Needs Verification</span>
+
+                {% else %}
+                    <span class="status-badge not-matched">Not a Match</span>
+                {% endif %}
+
+            </div>
+
+            <div class="match-box">
+                <h2>{{ scheme["Matched Criteria"] }}/{{ scheme["Total Criteria"] }}</h2>
+                <p>Criteria Matched</p>
+            </div>
+
+        </div>
+
+        <div class="score-info">
+            <strong>Criteria Matched:</strong>
+            {{ scheme["Matched Criteria"] }}
+        </div>
+
+        <div class="score-info">
+            <strong>Criteria Not Matched:</strong>
+            {{ scheme["Mismatched Criteria"] }}
+        </div>
+
+        <div class="score-info">
+            <strong>Needs Verification:</strong>
+            {{ scheme["Unverified Criteria"] }}
+        </div>
+
+        <div class="score-info">
+            <strong>Verification Coverage:</strong>
+            {{ scheme["Verification Coverage"] }}
+        </div>
+          
+
+        <div class="result-divider"></div>
+
+        <div class="result-detail">
+            <h3>Explanation</h3>
+            <p>{{ scheme["Explanation"] }}</p>
+        </div>
+
+        <div class="result-detail">
+            <h3>Benefits</h3>
+            <p>{{ scheme["Benefits"] }}</p>
+        </div>
+
+        <div class="result-detail">
+            <h3>Required Documents</h3>
+            <p>{{ scheme["Documents"] }}</p>
+        </div>
+
+        <div class="apply-section">
+
+            {% set link = (scheme["Apply_Link"] or "") | trim %}
+
+            {% if link.startswith("https://") or link.startswith("http://") %}
+
+                <h3>Application Instructions</h3>
+
+                <a href="{{ link }}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="apply-button">
+                    Visit official portal
+                </a>
+
+            {% elif link %}
+
+                <h3>Application Instructions</h3>
+                <p>{{ link }}</p>
+
+            {% else %}
+
+                <p>Online application link is currently unavailable.</p>
+
+            {% endif %}
+
+        </div>
+
+        {% if scheme["Missing Information"] %}
+        <div class="warning-box">
+            <h3>Information to Verify</h3>
+            <p>{{ scheme["Missing Information"] | join(", ") }}</p>
+        </div>
+        {% endif %}
+
+        {% if scheme["Mismatches"] %}
+        <div class="mismatch-box">
+            <h3>Criteria Not Matched</h3>
+            <p>{{ scheme["Mismatches"] | join(", ") }}</p>
+        </div>
+        {% endif %}
+
+    </div>
+
+    {% endfor %}
+
+    <div class="results-note">
+        <strong>Important Note:</strong>
+        These recommendations are based on the information available
+        in our dataset. A match does not guarantee eligibility.
+        Always verify the official scheme guidelines before applying.
+    </div>
+
+    <div class="results-actions">
+        <a href="/find-schemes" class="btn-primary">Search again</a>
+        <a href="/" class="btn-secondary">Back to home</a>
+    </div>
+
+</section>
+
+{% endblock %}

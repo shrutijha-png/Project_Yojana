@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block title %}Explore Schemes{% endblock %}
+
+{% block content %}
+
+<section class="categories">
+
+    <h1>
+        {% if selected_category %}
+            {{ selected_category }} Schemes
+        {% else %}
+            Explore Government Schemes
+        {% endif %}
+    </h1>
+
+    <p>Discover government schemes and their benefits.</p>
+
+    <div class="scheme-container">
+
+        {% if schemes %}
+
+            {% for scheme in schemes %}
+
+            <div class="scheme-card">
+
+                <h2>{{ scheme["Scheme_Name"] }}</h2>
+
+                <p><strong>State:</strong>
+                    {{ scheme["State"] or "Not specified" }}
+                </p>
+
+                <p><strong>Occupation:</strong>
+                    {{ scheme["Occupation"] or "Not specified" }}
+                </p>
+
+                <p><strong>Education:</strong>
+                    {{ scheme["Education"] or "Not specified" }}
+                </p>
+
+                <p><strong>Benefits:</strong>
+                    {{ scheme["Benefits"] or "Not specified" }}
+                </p>
+
+                <p><strong>Age:</strong>
+                    {% if scheme["Min_Age"] != "" and scheme["Max_Age"] != "" %}
+                        {{ scheme["Min_Age"]|int }} to {{ scheme["Max_Age"]|int }} years
+                    {% else %}
+                        Not specified
+                    {% endif %}
+                </p>
+
+            </div>
+
+            {% endfor %}
+
+        {% else %}
+
+            <div class="scheme-card">
+                <h2>No Schemes Available Yet!</h2>
+                <p>
+                    We are working on adding schemes to this category.
+                    Please check again later.
+                </p>
+                <a href="/explore">View all schemes</a>
+            </div>
+
+        {% endif %}
+
+    </div>
+
+    <a class="back-link" href="/">Back to home</a>
+
+</section>
+
+{% endblock %}

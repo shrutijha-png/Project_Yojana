@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Yojana Sathi{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Main">
+        <a class="logo" href="/">Yojana Sathi</a>
+        <div class="nav-links">
+            <a href="/" class="{% if request.path == '/' %}active{% endif %}">Home</a>
+            <a href="/explore" class="{% if request.path == '/explore' %}active{% endif %}">Explore schemes</a>
+            <a href="/find-schemes" class="{% if request.path == '/find-schemes' %}active{% endif %}">Find schemes</a>
+            <a href="/about" class="{% if request.path == '/about' %}active{% endif %}">About</a>
+        </div>
+    </nav>
+    <main id="main">
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="footer">
+        <h3>Yojana Sathi</h3>
+        <p>A guide to government schemes. Always check eligibility on the official scheme guidelines.</p>
+        <p>&copy; 2026 Yojana Sathi. Student project.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+
+{% block title %}Find Schemes | Yojana Sathi{% endblock %}
+
+{% block content %}
+
+<section class="form-section">
+
+    <div class="section-heading">
+        <h2>Find schemes for you</h2>
+        <p>Fill in what you know. Optional fields help us check more rules.</p>
+    </div>
+
+    <div class="form-card">
+
+        <form action="/recommend" method="POST">
+
+            {% if error %}
+                <div class="error-message">
+                    {{ error }}
+                </div>
+            {% endif %}
+
+            <div class="form-grid">
+
+                <div class="form-group">
+                    <label>Age</label>
+                    <input type="number" name="age" min="1" max="100" placeholder="Enter your age" required>
+                </div>
+
+                <div class="form-group">
+                    <label>State</label>
+                    <input type="text" name="state" placeholder="Enter your state" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select your category</option>
+                        <option value="General">General</option>
+                        <option value="OBC">OBC</option>
+                        <option value="SC">SC</option>
+                        <option value="ST">ST</option>
+                        <option value="EWS">EWS</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Occupation</label>
+                    <input
+                        type="text"
+                        id="occupation"
+                        name="occupation"
+                        list="occupation-options"
+                        placeholder="Enter your occupation"
+                        required
+                    >
+
+                    <datalist id="occupation-options">
+                        <option value="Student">
+                        <option value="Farmer">
+                        <option value="Self-employed">
+                        <option value="Employed">
+                        <option value="Unemployed">
+                        <option value="Journalist">
+                        <option value="RTI Researcher">
+                        <option value="Other">
+                    </datalist>
+                </div>
+
+                <div class="form-group">
+                    <label>Education</label>
+
+                    <input
+                        type="text"
+                        name="education"
+                        list="education-options"
+                        placeholder="Select or enter your education"
+                        required
+                    >
+
+                    <datalist id="education-options">
+                        <option value="Passed Class 10th, currently enrolled in Class 11th">
+                        <option value="Passed Class 10th, enrolled in a professional/technical course">
+                        <option value="Class 12th">
+                        <option value="Graduate">
+                        <option value="Postgraduate">
+                        <option value="Other">
+                    </datalist>
+                </div>
+
+                <div class="form-group">
+                    <label>Merit Rank (if applicable)</label>
+                    <input type="number" name="rank" min="1" step="1" placeholder="Enter rank">
+                </div>
+
+                <div class="form-group">
+                    <label for="income">Annual Family Income (₹)</label>
+                    <input
+                        type="number"
+                        id="income"
+                        name="income"
+                        min="0"
+                        step="any"
+                        placeholder="Enter annual family income"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="gender">Gender</label>
+                    <select id="gender" name="gender">
+                        <option value="">Prefer not to say</option>
+                        <option value="Female">Female</option>
+                        <option value="Male">Male</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="disability">Disability Status</label>
+                    <select id="disability" name="disability">
+                        <option value="">Prefer not to say</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <p class="privacy-notice">
+                Your information is used only to check government scheme
+                eligibility. We do not store your personal details.
+            </p>
+
+            <button type="submit" class="form-button">
+                Find matching schemes
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}

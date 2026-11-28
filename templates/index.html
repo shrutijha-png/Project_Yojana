@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block title %}Home | Yojana Sathi{% endblock %}
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Find government schemes you may be eligible for</h1>
+        <p>
+            Enter your age, state, category and a few other details.
+            Yojana Sathi compares them with each scheme's rules and shows
+            what matches, what does not, and what you still need to verify.
+        </p>
+        <div class="hero-buttons">
+            <a href="/find-schemes" class="btn-primary">Check my eligibility</a>
+            <a href="/explore" class="btn-secondary">Browse schemes</a>
+        </div>
+    </div>
+
+    <aside class="slip" aria-label="How it works">
+        <div class="slip-head">How it works</div>
+        <ol>
+            <li><b>Enter your details</b><span>Age, state, category, occupation and education.</span></li>
+            <li><b>We check the rules</b><span>Each scheme is compared with what you entered.</span></li>
+            <li><b>Read your results</b><span>See matches, mismatches and documents to carry.</span></li>
+        </ol>
+    </aside>
+</section>
+
+<section class="categories">
+    <div class="section-heading">
+        <h2>Browse by category</h2>
+        <p>Pick a category to see the schemes in our dataset.</p>
+    </div>
+    <div class="category-grid">
+        <a href="/explore?category=Education" class="category-card">
+            <h3>Education</h3><p>Scholarships and student support.</p>
+        </a>
+        <a href="/explore?category=Employment" class="category-card">
+            <h3>Employment</h3><p>Jobs, training and self-employment help.</p>
+        </a>
+        <a href="/explore?category=Women Welfare" class="category-card">
+            <h3>Women welfare</h3><p>Support schemes for women and girls.</p>
+        </a>
+        <a href="/explore?category=Agriculture" class="category-card">
+            <h3>Agriculture</h3><p>Income and input support for farmers.</p>
+        </a>
+        <a href="/explore?category=Housing%20%26%20Basic%20Support" class="category-card">
+            <h3>Housing and basic support</h3><p>Housing and essential welfare benefits.</p>
+        </a>
+        <a href="/explore?category=Financial%20%26%20Social%20Security" class="category-card">
+            <h3>Financial and social security</h3><p>Banking, pensions and insurance.</p>
+        </a>
+    </div>
+</section>
+
+<section class="find-section" id="find-schemes">
+    <div class="find-content">
+        <h2>Not sure where to start?</h2>
+        <p>Answer a few questions and we will list the schemes that fit you, and flag anything we could not check.</p>
+        <a href="/find-schemes" class="btn-primary">Check my eligibility</a>
+    </div>
+</section>
+
+{% endblock %}
